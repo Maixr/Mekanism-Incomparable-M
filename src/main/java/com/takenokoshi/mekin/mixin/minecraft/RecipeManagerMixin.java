@@ -80,11 +80,11 @@ public class RecipeManagerMixin {
                 result.remove(MekUtConstants.rl("processing/" + name + "/clump/from_raw"));
                 result.remove(MekUtConstants.rl("processing/" + name + "/clump/from_raw_block"));
                 result.remove(MekUtConstants.rl("processing/" + name + "/clump/from_shard"));
-                result.remove(MekUtConstants.rl("processing/" + name + "/clean_slurry"));
-                result.remove(MekUtConstants.rl("processing/" + name + "/dirty_slurry/from_raw"));
-                result.remove(MekUtConstants.rl("processing/" + name + "/dirty_slurry/from_raw_block"));
-                result.remove(MekUtConstants.rl("processing/" + name + "/gem/from_raw"));
-                result.remove(MekUtConstants.rl("processing/" + name + "/gem/from_raw_block"));
+                result.remove(MekUtConstants.rl("processing/" + name + "/slurry/clean"));
+                result.remove(MekUtConstants.rl("processing/" + name + "/slurry/dirty/from_raw"));
+                result.remove(MekUtConstants.rl("processing/" + name + "/slurry/dirty/from_raw_block"));
+                result.remove(MekUtConstants.rl("processing/" + name + "/final/from_raw"));
+                result.remove(MekUtConstants.rl("processing/" + name + "/final/from_raw_block"));
                 result.remove(MekUtConstants.rl("processing/" + name + "/dust/from_raw"));
                 result.remove(MekUtConstants.rl("processing/" + name + "/dust/from_raw_block"));
                 result.remove(MekUtConstants.rl("processing/" + name + "/shard/from_raw"));
