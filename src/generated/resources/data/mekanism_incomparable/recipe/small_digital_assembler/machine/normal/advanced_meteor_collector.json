@@ -1,8 +1,8 @@
 {
   "type": "mekanism_utilities:small_digital_assembler",
   "chemical_input": {
-    "amount": 80000,
-    "chemical": "mekmm:uu_matter"
+    "amount": 8000,
+    "chemical": "mekanism:osmium"
   },
   "fluid_input": {
     "amount": 50000,

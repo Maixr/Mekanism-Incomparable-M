@@ -26,11 +26,10 @@ public class MekInRecipeProvider extends RecipeProvider {
         ControlCircuitRecipes.buildRecipes(output, RecipeProvider::has);
         ControlMatrixRecipes.buildRecipes(output);
         EnrichingRecipes.buildRecipes(output);
-        MaterialProcessingRecipes.buildRecipes(output, RecipeProvider::has);
         MekanismAlloyRecipes.buildRecipes(output);
         MeteorCollectorRecipes.buildRecipes(output);
         PRCRecipes.buildRecipes(output);
-        ProcessorRecipes.buildRecipes(output);
+        ProcessingRecipes.buildRecipes(output);
         SDARecipes.buildRecipes(output);
         SDRCRecipes.buildRecipes(output);
         SPSRecipes.buildRecipes(output);

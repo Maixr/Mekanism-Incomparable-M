@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:metallurgic_infusing",
+  "chemical_input": {
+    "amount": 800000000,
+    "chemical": "mekanism:hydrogen"
+  },
+  "item_input": {
+    "count": 16,
+    "item": "mekanism_incomparable:luminous_alloy"
+  },
+  "output": {
+    "count": 1,
+    "id": "mekanism_incomparable:steller_alloy"
+  },
+  "per_tick_usage": false
+}

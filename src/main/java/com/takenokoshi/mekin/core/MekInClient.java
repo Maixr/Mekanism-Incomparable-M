@@ -12,6 +12,7 @@ import net.minecraft.world.level.material.Fluid;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
@@ -22,6 +23,9 @@ public class MekInClient extends MekIn {
         super(modEventBus, modContainer);
         modEventBus.addListener(this::clientSetup);
         modEventBus.addListener(MekInScreens::registerScreens);
+        if (ModList.get().isLoaded("mekmm")) {
+            modEventBus.addListener(MekMMClientModule::registerScreens);
+        }
         modEventBus.addListener(this::registerClientExtensions);
     }
 

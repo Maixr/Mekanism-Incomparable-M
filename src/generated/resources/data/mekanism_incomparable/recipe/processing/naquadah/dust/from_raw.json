@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism_extras"
+    }
+  ],
+  "type": "mekanism:enriching",
+  "input": {
+    "count": 1,
+    "tag": "c:raw_materials/naquadah"
+  },
+  "output": {
+    "count": 6,
+    "id": "mekanism_extras:dust_naquadah"
+  }
+}

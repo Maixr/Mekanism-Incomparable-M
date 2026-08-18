@@ -6,20 +6,16 @@
   },
   "fluid_input": {
     "amount": 1000,
-    "fluid": "advanced_ae:quantum_infusion_source"
+    "fluid": "mekanism:ethene"
   },
   "list_item_input": [
     {
       "count": 2,
-      "item": "emextras:supreme_quantum_control_circuit"
+      "item": "mekanism_incomparable:potent_control_circuit"
     },
     {
-      "count": 2,
-      "item": "mekanism_extras:alloy_thermonuclear"
-    },
-    {
-      "count": 2,
-      "item": "evolvedmekanism:alloy_subatomic"
+      "count": 4,
+      "item": "mekanism_incomparable:polonium_alloy"
     },
     {
       "count": 8,

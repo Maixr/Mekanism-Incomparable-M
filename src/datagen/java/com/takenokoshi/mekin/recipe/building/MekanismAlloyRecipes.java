@@ -1,35 +1,26 @@
 package com.takenokoshi.mekin.recipe.building;
 
-import com.jerry.mekextras.common.registries.ExtraChemicals;
-import com.jerry.mekextras.common.registries.ExtraItems;
 import com.takenokoshi.mekin.core.MekInConstants;
-import com.takenokoshi.mekin.recipe.builder.APTRecipeBuilder;
-import com.takenokoshi.mekin.recipe.builder.ChemixerRecipeBuilder;
 import com.takenokoshi.mekin.registries.MekInChemicals;
-import com.takenokoshi.mekin.registries.MekInFluids;
 import com.takenokoshi.mekin.registries.MekInItems;
 import com.takenokoshi.mekut.recipe.builder.ItemStackListFluidChemicalToItemFluidChemicalRecipeBuilder;
 import com.takenokoshi.mekut.registries.MekUtChemicals;
 import com.takenokoshi.mekut.registries.MekUtItems;
 
-import fr.iglee42.evolvedmekanism.registries.EMItems;
-import fr.iglee42.evolvedmekanism.registries.EMTags;
+import fixdol.mekanismelements.common.registries.MSGases;
 import mekanism.api.chemical.ChemicalStack;
-import mekanism.api.datagen.recipe.builder.CombinerRecipeBuilder;
 import mekanism.api.datagen.recipe.builder.ItemStackChemicalToItemStackRecipeBuilder;
-import mekanism.api.datagen.recipe.builder.NucleosynthesizingRecipeBuilder;
 import mekanism.api.recipes.ingredients.creator.IngredientCreatorAccess;
 import mekanism.common.registries.MekanismChemicals;
 import mekanism.common.registries.MekanismItems;
 import mekanism.common.resource.PrimaryResource;
 import mekanism.common.resource.ResourceType;
+import mekanism.common.tags.MekanismTags;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.ItemTags;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.fluids.FluidStack;
-
-import static com.moakiee.ae2lt.registry.ModItems.FIRMAMENT_ALLOY_INGOT;
 
 public class MekanismAlloyRecipes {
     public static void buildRecipes(RecipeOutput output) {
@@ -85,7 +76,7 @@ public class MekanismAlloyRecipes {
                 .metallurgicInfusing(
                         IngredientCreatorAccess.item()
                                 .from(ItemTags.create(ResourceLocation.fromNamespaceAndPath("c", "ingots/tin")), 8),
-                        IngredientCreatorAccess.chemicalStack().from(MekUtChemicals.FLUIX.asStack(80)),
+                        IngredientCreatorAccess.chemicalStack().from(MekUtChemicals.AMETHYST.asStack(80)),
                         MekUtItems.ELASTIC_ALLOY.asStack(1),
                         false)
                 .build(output, MekInConstants.rl("alloy/elastic"));
@@ -93,14 +84,14 @@ public class MekanismAlloyRecipes {
                 .metallurgicInfusing(
                         IngredientCreatorAccess.item().from(
                                 MekanismItems.PROCESSED_RESOURCES.get(ResourceType.CRYSTAL, PrimaryResource.TIN), 1),
-                        IngredientCreatorAccess.chemicalStack().from(MekUtChemicals.FLUIX.asStack(160)),
+                        IngredientCreatorAccess.chemicalStack().from(MekUtChemicals.AMETHYST.asStack(160)),
                         MekUtItems.ELASTIC_ALLOY.asStack(32),
                         false)
                 .build(output, MekInConstants.rl("alloy/elastic_easy"));
         ItemStackChemicalToItemStackRecipeBuilder
                 .metallurgicInfusing(
                         IngredientCreatorAccess.item().from(MekUtItems.ELASTIC_ALLOY.asStack(8)),
-                        IngredientCreatorAccess.chemicalStack().from(MekUtChemicals.SINGULARITY.asStack(160)),
+                        IngredientCreatorAccess.chemicalStack().from(MekUtChemicals.REFINED_LAPIS_LAZULI.asStack(160)),
                         MekUtItems.CONVERGENT_ALLOY.asStack(1),
                         false)
                 .build(output, MekInConstants.rl("alloy/convergent"));
@@ -111,97 +102,68 @@ public class MekanismAlloyRecipes {
                         MekUtItems.COMPISITE_ALLOY.asStack(1),
                         false)
                 .build(output, MekInConstants.rl("alloy/composite"));
-        // extras alloy
+        // mekin
         ItemStackListFluidChemicalToItemFluidChemicalRecipeBuilder
-                .smallDigitalReactionChamber(ExtraItems.RADIANCE_ALLOY.asStack(1), FluidStack.EMPTY,
-                        ChemicalStack.EMPTY)
-                .addItemInput(MekanismItems.ATOMIC_ALLOY, 4)
+                .smallDigitalReactionChamber(MekInItems.PLUTONIUM_ALLOY.asStack(1),
+                        FluidStack.EMPTY, ChemicalStack.EMPTY)
                 .addItemInput(MekUtItems.COMPISITE_ALLOY, 4)
-                .addItemInput(MekUtItems.IRIDIUM_INGOT, 4)
+                .addItemInput(MekanismItems.ATOMIC_ALLOY, 4)
+                .addItemInput(MekUtItems.IRIDIUM_INGOT, 1)
                 .setFluidInput(Tags.Fluids.LAVA, 200)
-                .setChemicalInput(ExtraChemicals.RADIANCE.asStack(320))
-                .build(output, MekInConstants.rl("alloy/radiance"));
+                .setChemicalInput(MekanismChemicals.PLUTONIUM.asStack(1000L))
+                .build(output, MekInConstants.rl("alloy/plutonium"));
+        ItemStackListFluidChemicalToItemFluidChemicalRecipeBuilder
+                .smallDigitalReactionChamber(MekInItems.POLONIUM_ALLOY.asStack(1), FluidStack.EMPTY,
+                        ChemicalStack.EMPTY)
+                .addItemInput(MekInItems.PLUTONIUM_ALLOY, 4)
+                .addItemInput(MekanismTags.Items.PROCESSED_RESOURCES.get(ResourceType.INGOT, PrimaryResource.LEAD), 4)
+                .setFluidInput(Tags.Fluids.LAVA, 1000)
+                .setChemicalInput(MekanismChemicals.POLONIUM.asStack(4000L))
+                .build(output, MekInConstants.rl("alloy/polonium"));
+        ItemStackListFluidChemicalToItemFluidChemicalRecipeBuilder
+                .smallDigitalReactionChamber(MekInItems.NEUTRON_ALLOY.asStack(1), FluidStack.EMPTY,
+                        ChemicalStack.EMPTY)
+                .addItemInput(MekInItems.POLONIUM_ALLOY, 4)
+                .addItemInput(MekInItems.NEUTROLIGHT_PELLET, 1)
+                .setFluidInput(Tags.Fluids.LAVA, 5000)
+                .setChemicalInput(MekUtChemicals.NETHERITE.asStack(16000L))
+                .build(output, MekInConstants.rl("alloy/neutron"));
+        ItemStackListFluidChemicalToItemFluidChemicalRecipeBuilder
+                .smallDigitalReactionChamber(MekInItems.PHOTONIC_ALLOY.asStack(1), FluidStack.EMPTY,
+                        ChemicalStack.EMPTY)
+                .addItemInput(MekInItems.NEUTRON_ALLOY, 4)
+                .addItemInput(MekanismItems.ANTIMATTER_PELLET, 1)
+                .setFluidInput(Tags.Fluids.LAVA, 20000)
+                .setChemicalInput(MekInChemicals.SILVER.asStack(64000L))
+                .build(output, MekInConstants.rl("alloy/photonic"));
+
         ItemStackChemicalToItemStackRecipeBuilder
                 .metallurgicInfusing(
-                        IngredientCreatorAccess.item().from(ExtraItems.RADIANCE_ALLOY.asStack(4)),
-                        IngredientCreatorAccess.chemicalStack().from(ExtraChemicals.THERMONUCLEAR.asStack(480)),
-                        ExtraItems.THERMONUCLEAR_ALLOY.asStack(1),
+                        IngredientCreatorAccess.item().from(MekUtItems.STARDUST_ALLOY, 16),
+                        IngredientCreatorAccess.chemicalStack().fromHolder(MekUtChemicals.GLOWSTONE, 40_000L),
+                        MekInItems.LUMINOUS_ALLOY.asStack(1),
                         false)
-                .build(output, MekInConstants.rl("alloy/thermonuclear"));
-        new APTRecipeBuilder(
-                IngredientCreatorAccess.item().from(ExtraItems.THERMONUCLEAR_ALLOY.asStack(4)),
-                IngredientCreatorAccess.chemicalStack().from(ExtraChemicals.SHINING.asStack(640)),
-                ExtraItems.SHINING_ALLOY.asStack(1),
-                false)
-                .build(output, MekInConstants.rl("alloy/shining"));
-        new APTRecipeBuilder(
-                IngredientCreatorAccess.item().from(ExtraItems.SHINING_ALLOY.asStack(4)),
-                IngredientCreatorAccess.chemicalStack().from(ExtraChemicals.SPECTRUM.asStack(800)),
-                ExtraItems.SPECTRUM_ALLOY.asStack(1),
-                false)
-                .build(output, MekInConstants.rl("alloy/spectrum"));
-        // evolved alloy
-        ItemStackListFluidChemicalToItemFluidChemicalRecipeBuilder
-                .smallDigitalReactionChamber(EMItems.HYPERCHARGED_ALLOY.asStack(1), FluidStack.EMPTY,
-                        ChemicalStack.EMPTY)
-                .addItemInput(MekanismItems.ATOMIC_ALLOY, 4)
-                .addItemInput(MekUtItems.COMPISITE_ALLOY, 4)
-                .addItemInput(MekUtItems.IRIDIUM_INGOT, 4)
-                .setFluidInput(Tags.Fluids.LAVA, 200)
-                .setChemicalInput(IngredientCreatorAccess.chemicalStack().from(EMTags.Gases.URANIUM, 320))
-                .build(output, MekInConstants.rl("alloy/hypercharged"));
-        NucleosynthesizingRecipeBuilder
-                .nucleosynthesizing(
-                        IngredientCreatorAccess.item().from(EMTags.Items.ALLOYS_HYPERCHARGED, 4),
-                        IngredientCreatorAccess.chemicalStack().from(MekanismChemicals.ANTIMATTER.asStack(200)),
-                        EMItems.SUBATOMIC_ALLOY.asStack(1),
-                        1000, false)
-                .build(output, MekInConstants.rl("alloy/subatomic"));
-        new APTRecipeBuilder(
-                IngredientCreatorAccess.item().from(EMTags.Items.ALLOYS_SUBATOMIC, 4),
-                IngredientCreatorAccess.chemicalStack().from(EMTags.Gases.BETTER_GOLD, 160),
-                EMItems.SINGULAR_ALLOY.asStack(1),
-                false)
-                .build(output, MekInConstants.rl("alloy/singular"));
-        new APTRecipeBuilder(
-                IngredientCreatorAccess.item().from(EMTags.Items.ALLOYS_SINGULAR, 4),
-                IngredientCreatorAccess.chemicalStack().from(EMTags.Gases.PLASLITHERITE, 160),
-                EMItems.EXOVERSAL_ALLOY.asStack(1),
-                false)
-                .build(output, MekInConstants.rl("alloy/exoversal"));
-        // mekin alloy
-        new ChemixerRecipeBuilder(
-                IngredientCreatorAccess.item().from(FIRMAMENT_ALLOY_INGOT, 4),
-                IngredientCreatorAccess.item().from(MekUtItems.STARDUST_ALLOY, 16),
-                IngredientCreatorAccess.chemicalStack().fromHolder(MekInChemicals.COSMOS_ETHER, 4000),
-                MekInItems.ASTRAL_ALLOY.asStack(1))
-                .build(output, MekInConstants.rl("alloy/atral"));
-        ItemStackListFluidChemicalToItemFluidChemicalRecipeBuilder
-                .smallDigitalReactionChamber(MekInItems.EXOREFRACTIVE_PRISMATIC_ALLOY.asStack(1), FluidStack.EMPTY,
-                        ChemicalStack.EMPTY)
-                .addItemInput(EMTags.Items.ALLOYS_EXOVERSAL, 2)
-                .addItemInput(ExtraItems.SPECTRUM_ALLOY, 2)
-                .setChemicalInput(MekInChemicals.OBLIVION_SINGULARITY.asStack(160))
-                .setFluidInput(MekInFluids.FLUX.asStack(10))
-                .build(output, MekInConstants.rl("alloy/exorefractive_prismatic"));
-        CombinerRecipeBuilder
-                .combining(
-                        IngredientCreatorAccess.item().from(MekInItems.IRON_STARLIGHT, 1),
-                        IngredientCreatorAccess.item().from(MekInItems.EXOREFRACTIVE_PRISMATIC_ALLOY, 2),
-                        MekInItems.TRAJECTORY_ALLOY.asStack(1))
-                .build(output, MekInConstants.rl("alloy/trajectory"));
+                .build(output, MekInConstants.rl("alloy/luminous"));
         ItemStackChemicalToItemStackRecipeBuilder
                 .metallurgicInfusing(
-                        IngredientCreatorAccess.item().from(MekInItems.TRAJECTORY_ALLOY, 2),
-                        IngredientCreatorAccess.chemicalStack().from(MekInChemicals.ELECTRINE.asStack(160_000L)),
-                        MekInItems.RESONANCE_ALLOY.asStack(1),
+                        IngredientCreatorAccess.item().from(MekInItems.LUMINOUS_ALLOY, 16),
+                        IngredientCreatorAccess.chemicalStack().fromHolder(MekanismChemicals.HYDROGEN, 800_000_000L),
+                        MekInItems.STELLER_ALLOY.asStack(1),
                         false)
-                .build(output, MekInConstants.rl("alloy/resonance"));
-        CombinerRecipeBuilder
-                .combining(
-                        IngredientCreatorAccess.item().from(MekInItems.ETERNAL_STARLIGHT, 1),
-                        IngredientCreatorAccess.item().from(MekInItems.RESONANCE_ALLOY, 2),
-                        MekInItems.COODINATE_ALLOY.asStack(1))
-                .build(output, MekInConstants.rl("alloy/coodinate"));
+                .build(output, MekInConstants.rl("alloy/steller"));
+        ItemStackChemicalToItemStackRecipeBuilder
+                .metallurgicInfusing(
+                        IngredientCreatorAccess.item().from(MekInItems.STELLER_ALLOY, 16),
+                        IngredientCreatorAccess.chemicalStack().fromHolder(MSGases.HELIUM, 800_000_000L),
+                        MekInItems.COSMIC_ALLOY.asStack(1),
+                        false)
+                .build(output, MekInConstants.rl("alloy/cosmic"));
+        ItemStackChemicalToItemStackRecipeBuilder
+                .metallurgicInfusing(
+                        IngredientCreatorAccess.item().from(MekInItems.COSMIC_ALLOY, 16),
+                        IngredientCreatorAccess.chemicalStack().fromHolder(MekanismChemicals.ANTIMATTER, 100_000_000L),
+                        MekInItems.ASTRAL_ALLOY.asStack(1),
+                        false)
+                .build(output, MekInConstants.rl("alloy/astral"));
     }
 }

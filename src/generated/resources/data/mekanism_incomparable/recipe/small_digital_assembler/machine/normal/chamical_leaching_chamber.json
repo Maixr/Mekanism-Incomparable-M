@@ -11,15 +11,11 @@
   "list_item_input": [
     {
       "count": 2,
-      "item": "emextras:absolute_overclocked_control_circuit"
+      "item": "mekanism_incomparable:enhanced_control_circuit"
     },
     {
       "count": 4,
-      "item": "mekanism_extras:alloy_radiance"
-    },
-    {
-      "count": 4,
-      "item": "evolvedmekanism:alloy_hypercharged"
+      "item": "mekanism_incomparable:plutonium_alloy"
     },
     {
       "count": 1,

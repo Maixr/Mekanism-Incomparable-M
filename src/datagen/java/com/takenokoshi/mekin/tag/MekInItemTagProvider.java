@@ -5,9 +5,6 @@ import java.util.concurrent.CompletableFuture;
 import org.jetbrains.annotations.Nullable;
 
 import com.takenokoshi.mekin.core.MekInConstants;
-import com.takenokoshi.mekin.recipe.MekInMaterial;
-import com.takenokoshi.mekin.registries.MekInItems;
-
 import net.minecraft.core.HolderLookup.Provider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
@@ -27,14 +24,6 @@ public class MekInItemTagProvider extends ItemTagsProvider {
 
     @Override
     protected void addTags(Provider provider) {
-        tag(MekInMaterial.OVERLOAD.rawTag())
-                .add(MekInItems.RAW_OVERLOAD.get());
-        tag(MekInMaterial.OVERLOAD.clumpTag())
-                .add(MekInItems.OVERLOAD_CLUMP.get());
-        tag(MekInMaterial.OVERLOAD.crystalTag())
-                .add(MekInItems.OVERLOAD_CRYSTAL.get());
-        tag(MekInMaterial.OVERLOAD.shardTag())
-                .add(MekInItems.OVERLOAD_SHARD.get());
     }
 
 }

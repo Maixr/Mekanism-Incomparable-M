@@ -33,36 +33,22 @@ public class MekInBlocks {
     public static final BlockRegistryObject<Block, BlockItem> AUGMENT_CONTROL_MATRIX = BLOCKS
             .register("augment_control_matrix", BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GREEN));
 
-    public static final BlockRegistryObject<Block, BlockItem> ABSOLUTE_CONTROL_MATRIX = BLOCKS
-            .register("absolute_control_matrix", BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW));
+    public static final BlockRegistryObject<Block, BlockItem> ENHANCED_CONTROL_MATRIX = BLOCKS
+            .register("enhanced_control_matrix", BlockBehaviour.Properties.of());
 
-    public static final BlockRegistryObject<Block, BlockItem> SUPREME_CONTROL_MATRIX = BLOCKS
-            .register("supreme_control_matrix", BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED));
+    public static final BlockRegistryObject<Block, BlockItem> POTENT_CONTROL_MATRIX = BLOCKS
+            .register("potent_control_matrix", BlockBehaviour.Properties.of());
 
-    public static final BlockRegistryObject<Block, BlockItem> COSMIC_CONTROL_MATRIX = BLOCKS
-            .register("cosmic_control_matrix", BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE));
+    public static final BlockRegistryObject<Block, BlockItem> PRIME_CONTROL_MATRIX = BLOCKS
+            .register("prime_control_matrix", BlockBehaviour.Properties.of());
 
-    public static final BlockRegistryObject<Block, BlockItem> INFINITE_CONTROL_MATRIX = BLOCKS
-            .register("infinite_control_matrix", BlockBehaviour.Properties.of().mapColor(MapColor.NONE));
-
-    public static final BlockRegistryObject<Block, BlockItem> OVERCLOCKED_CONTROL_MATRIX = BLOCKS
-            .register("overclocked_control_matrix", BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GREEN));
-
-    public static final BlockRegistryObject<Block, BlockItem> QUANTUM_CONTROL_MATRIX = BLOCKS
-            .register("quantum_control_matrix", BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE));
-
-    public static final BlockRegistryObject<Block, BlockItem> DENSE_CONTROL_MATRIX = BLOCKS
-            .register("dense_control_matrix", BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW));
-
-    public static final BlockRegistryObject<Block, BlockItem> MULTIVERSAL_CONTROL_MATRIX = BLOCKS
-            .register("multiversal_control_matrix", BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK));
+    public static final BlockRegistryObject<Block, BlockItem> APEX_CONTROL_MATRIX = BLOCKS
+            .register("apex_control_matrix", BlockBehaviour.Properties.of());
 
     public static final BlockRegistryObject<Block, BlockItem> COMET_CONTROL_MATRIX = BLOCKS
             .register("comet_control_matrix", BlockBehaviour.Properties.of().mapColor(MapColor.SAND));
 
     public static final BlockRegistryObject<Block, BlockItem> TITANIUM_CASING = BLOCKS
             .register("titanium_casing", BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_BLUE));
-
-    
 
 }

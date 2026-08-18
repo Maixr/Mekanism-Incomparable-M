@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:metallurgic_infusing",
+  "chemical_input": {
+    "amount": 100000000,
+    "chemical": "mekanism:antimatter"
+  },
+  "item_input": {
+    "count": 16,
+    "item": "mekanism_incomparable:cosmic_alloy"
+  },
+  "output": {
+    "count": 1,
+    "id": "mekanism_incomparable:astral_alloy"
+  },
+  "per_tick_usage": false
+}

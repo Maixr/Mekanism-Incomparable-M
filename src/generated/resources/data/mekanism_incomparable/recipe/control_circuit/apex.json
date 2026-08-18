@@ -1,0 +1,33 @@
+{
+  "type": "mekanism_utilities:small_digital_assembler",
+  "chemical_input": {
+    "amount": 1000,
+    "chemical": "mekanism:ethene"
+  },
+  "fluid_input": {
+    "amount": 1000,
+    "fluid": "mekanism:heavy_water"
+  },
+  "list_item_input": [
+    {
+      "count": 1,
+      "item": "mekanism_incomparable:prime_control_circuit"
+    },
+    {
+      "count": 2,
+      "item": "mekanism_incomparable:ultimate_control_matrix"
+    },
+    {
+      "count": 2,
+      "item": "mekanism_incomparable:augment_control_matrix"
+    },
+    {
+      "count": 4,
+      "item": "mekanism_incomparable:photonic_alloy"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "mekanism_incomparable:apex_control_circuit"
+  }
+}

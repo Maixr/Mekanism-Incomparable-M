@@ -1,0 +1,29 @@
+{
+  "type": "mekanism_utilities:small_digital_assembler",
+  "chemical_input": {
+    "amount": 4000,
+    "chemical": "mekanismgenerators:fusion_fuel"
+  },
+  "fluid_input": {
+    "amount": 1000,
+    "fluid": "mekanism:lithium"
+  },
+  "list_item_input": [
+    {
+      "count": 4,
+      "item": "mekanism_incomparable:enhanced_control_circuit"
+    },
+    {
+      "count": 2,
+      "item": "mekanism_incomparable:ultimate_control_matrix"
+    },
+    {
+      "count": 2,
+      "item": "mekanism_incomparable:augment_control_matrix"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "mekanism_incomparable:enhanced_control_matrix"
+  }
+}

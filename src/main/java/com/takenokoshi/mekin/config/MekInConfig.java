@@ -7,7 +7,6 @@ import java.util.Map;
 
 import com.takenokoshi.mekin.core.MekInConstants;
 import mekanism.common.config.IMekanismConfig;
-import mekanism.common.config.MekanismConfigHelper;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.config.IConfigSpec;
 import net.neoforged.fml.event.config.ModConfigEvent;
@@ -16,11 +15,14 @@ public class MekInConfig {
 
     private static final Map<IConfigSpec, IMekanismConfig> KNOWN_CONFIGS = new HashMap<>();
 
+    public static final MekInRecipeConfig recipe = new MekInRecipeConfig();
+
     public static void registerConfigs(ModContainer modContainer) {
+        MekInConfigHelper.registerConfig(KNOWN_CONFIGS, modContainer, recipe);
     }
 
     public static void onConfigLoad(ModConfigEvent configEvent) {
-        MekanismConfigHelper.onConfigLoad(configEvent, MekInConstants.MODID, KNOWN_CONFIGS);
+        MekInConfigHelper.onConfigLoad(configEvent, MekInConstants.MODID, KNOWN_CONFIGS);
     }
 
     public static Collection<IMekanismConfig> getConfigs() {

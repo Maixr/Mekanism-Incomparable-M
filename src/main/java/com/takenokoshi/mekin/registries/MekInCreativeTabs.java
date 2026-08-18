@@ -5,6 +5,7 @@ import com.takenokoshi.mekin.core.MekInLang;
 import mekanism.common.registration.MekanismDeferredHolder;
 import mekanism.common.registration.impl.CreativeTabDeferredRegister;
 import net.minecraft.world.item.CreativeModeTab;
+import net.neoforged.fml.ModList;
 
 public class MekInCreativeTabs {
     public static final CreativeTabDeferredRegister CREATIVE_TABS = new CreativeTabDeferredRegister(
@@ -13,7 +14,7 @@ public class MekInCreativeTabs {
     public static final MekanismDeferredHolder<CreativeModeTab, CreativeModeTab> MATERIALS = CREATIVE_TABS.register(
             "materials",
             MekInLang.CREATIVE_TAB_MATERIALS,
-            MekInItems.TIMESPACE_CONTROL_CIRCUIT,
+            MekInItems.GENERATION_7_CONTROL_CIRCUIT,
             builder -> builder.displayItems(
                     (displayParameters, output) -> {
                         CreativeTabDeferredRegister.addToDisplay(MekInItems.ITEMS, output);
@@ -27,38 +28,14 @@ public class MekInCreativeTabs {
             builder -> builder.displayItems(
                     (displayParameters, output) -> {
                         CreativeTabDeferredRegister.addToDisplay(MekInMachines.MACHINES.blockRegister, output);
+                        CreativeTabDeferredRegister.addToDisplay(MekInx20Machines.MACHINES.blockRegister,
+                                output);
+                        if (ModList.get().isLoaded("mekmm")) {
+                            addMoreMachineModlue(output);
+                        }
                     }));
 
-    public static final MekanismDeferredHolder<CreativeModeTab, CreativeModeTab> ABSOLUTE_MACHINES = CREATIVE_TABS
-            .register(
-                    "absolute_overclocked_machines",
-                    MekInLang.CREATIVE_TAB_ABSOLUTE_MACHINES,
-                    MekInAbsoluteMachines.ABSOLUTE_OVERCLOCKED_BOILER.getBlock().getItemHolder(),
-                    builder -> builder.displayItems(
-                            (displayParameters, output) -> {
-                                CreativeTabDeferredRegister.addToDisplay(MekInAbsoluteMachines.MACHINES.blockRegister,
-                                        output);
-                            }));
-
-    public static final MekanismDeferredHolder<CreativeModeTab, CreativeModeTab> SUPREME_MACHINES = CREATIVE_TABS
-            .register(
-                    "supreme_quantum_machines",
-                    MekInLang.CREATIVE_TAB_SUPREME_MACHINES,
-                    MekInSupremeMachines.SUPREME_QUANTUM_CHEMICAL_CRYSTALLIZER.getBlock().getItemHolder(),
-                    builder -> builder.displayItems(
-                            (displayParameters, output) -> {
-                                CreativeTabDeferredRegister.addToDisplay(MekInSupremeMachines.MACHINES.blockRegister,
-                                        output);
-                            }));
-
-    public static final MekanismDeferredHolder<CreativeModeTab, CreativeModeTab> INFINITE_MACHINES = CREATIVE_TABS
-            .register(
-                    "infinite_multiversal_machines",
-                    MekInLang.CREATIVE_TAB_INFINITE_MACHINES,
-                    MekInInfiniteMachines.INFINITE_MULTIVERSAL_BOILER.getBlock().getItemHolder(),
-                    builder -> builder.displayItems(
-                            (displayParameters, output) -> {
-                                CreativeTabDeferredRegister.addToDisplay(MekInInfiniteMachines.MACHINES.blockRegister,
-                                        output);
-                            }));
+    static void addMoreMachineModlue(CreativeModeTab.Output output) {
+        MekMMRegistryModule.addMachinesToCreativeTab(output);
+    }
 }

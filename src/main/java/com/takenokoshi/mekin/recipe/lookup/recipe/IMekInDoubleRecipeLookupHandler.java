@@ -4,10 +4,9 @@ import java.util.function.BiPredicate;
 
 import org.jetbrains.annotations.Nullable;
 
+import com.takenokoshi.mekaddonlib.recipe.inputcache.MekALDoubleInputRecipeCache;
 import com.takenokoshi.mekaddonlib.recipe.lookup.IMekALRecipeTypedLookupHandler;
 import com.takenokoshi.mekin.recipe.inputcache.MekInDoubleInputRecipeCache;
-import com.takenokoshi.mekut.recipe.inputcache.MekUtDoubleInputRecipeCache;
-
 import mekanism.api.chemical.ChemicalStack;
 import mekanism.api.recipes.MekanismRecipe;
 import mekanism.api.recipes.inputs.IInputHandler;
@@ -15,7 +14,7 @@ import mekanism.common.recipe.lookup.cache.DoubleInputRecipeCache;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.neoforge.fluids.FluidStack;
 
-public interface IMekInDoubleRecipeLookupHandler<INPUT_A, INPUT_B, RECIPE extends MekanismRecipe<?> & BiPredicate<INPUT_A, INPUT_B>, INPUT_CACHE extends MekUtDoubleInputRecipeCache<INPUT_A, ?, INPUT_B, ?, RECIPE, ?, ?>>
+public interface IMekInDoubleRecipeLookupHandler<INPUT_A, INPUT_B, RECIPE extends MekanismRecipe<?> & BiPredicate<INPUT_A, INPUT_B>, INPUT_CACHE extends MekALDoubleInputRecipeCache<INPUT_A, ?, INPUT_B, ?, RECIPE, ?, ?>>
         extends IMekALRecipeTypedLookupHandler<RECIPE, INPUT_CACHE> {
 
     /**

@@ -1,8 +1,8 @@
 {
   "type": "mekanism_utilities:small_digital_assembler",
   "chemical_input": {
-    "amount": 1280,
-    "chemical": "evolvedmekanism:uranium"
+    "amount": 2560,
+    "chemical": "mekanism:diamond"
   },
   "fluid_input": {
     "amount": 400,
@@ -20,10 +20,6 @@
     {
       "count": 16,
       "item": "mekanism:pellet_plutonium"
-    },
-    {
-      "count": 1,
-      "item": "megacells:cell_component_4m"
     }
   ],
   "output": {

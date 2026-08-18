@@ -1,6 +1,6 @@
 package com.takenokoshi.mekin.recipe.building;
 
-import com.fxd927.mekanismelements.common.registries.MSGases;
+import fixdol.mekanismelements.common.registries.MSGases;
 import com.takenokoshi.mekin.core.MekInConstants;
 import com.takenokoshi.mekin.registries.MekInChemicals;
 

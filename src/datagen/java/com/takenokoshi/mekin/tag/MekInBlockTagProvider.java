@@ -5,12 +5,9 @@ import java.util.concurrent.CompletableFuture;
 import org.jetbrains.annotations.Nullable;
 
 import com.takenokoshi.mekin.core.MekInConstants;
-import com.takenokoshi.mekin.registries.MekInAbsoluteMachines;
+import com.takenokoshi.mekin.registries.MekInx20Machines;
 import com.takenokoshi.mekin.registries.MekInBlocks;
-import com.takenokoshi.mekin.registries.MekInInfiniteMachines;
 import com.takenokoshi.mekin.registries.MekInMachines;
-import com.takenokoshi.mekin.registries.MekInSupremeMachines;
-
 import net.minecraft.core.HolderLookup.Provider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -31,11 +28,7 @@ public class MekInBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(MekInMachines.MACHINES.blockRegister.getPrimaryEntries().stream().map(DeferredHolder::get)
                         .toArray(Block[]::new))
-                .add(MekInAbsoluteMachines.MACHINES.blockRegister.getPrimaryEntries().stream().map(DeferredHolder::get)
-                        .toArray(Block[]::new))
-                .add(MekInSupremeMachines.MACHINES.blockRegister.getPrimaryEntries().stream().map(DeferredHolder::get)
-                        .toArray(Block[]::new))
-                .add(MekInInfiniteMachines.MACHINES.blockRegister.getPrimaryEntries().stream().map(DeferredHolder::get)
+                .add(MekInx20Machines.MACHINES.blockRegister.getPrimaryEntries().stream().map(DeferredHolder::get)
                         .toArray(Block[]::new))
                 .add(MekInBlocks.BLOCKS.getPrimaryEntries().stream().map(DeferredHolder::get)
                         .toArray(Block[]::new));

@@ -11,15 +11,11 @@
   "list_item_input": [
     {
       "count": 32,
-      "item": "emextras:cosmic_dense_control_circuit"
+      "item": "mekanism_incomparable:prime_control_circuit"
     },
     {
       "count": 64,
-      "item": "mekanism_extras:alloy_shining"
-    },
-    {
-      "count": 64,
-      "item": "evolvedmekanism:alloy_singular"
+      "item": "mekanism_incomparable:neutron_alloy"
     },
     {
       "count": 256,

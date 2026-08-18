@@ -3,10 +3,10 @@ package com.takenokoshi.mekin.recipe.inputcache;
 import java.util.function.BiPredicate;
 import java.util.function.Function;
 
+import com.takenokoshi.mekaddonlib.recipe.inputcache.MekALDoubleInputRecipeCache;
 import com.takenokoshi.mekaddonlib.recipe.type.MekALRecipeType;
 import com.takenokoshi.mekin.recipe.recipes.prefab.FluidChemicalToBiChemicalRecipe;
 import com.takenokoshi.mekin.recipe.recipes.prefab.ItemStackChemicalToChemicalRecipe;
-import com.takenokoshi.mekut.recipe.inputcache.MekUtDoubleInputRecipeCache;
 import com.takenokoshi.mekut.recipe.inputcache.MekUtDoubleInputRecipeCache.MekUtItemChemical;
 
 import mekanism.api.chemical.ChemicalStack;
@@ -23,7 +23,7 @@ public class MekInDoubleInputRecipeCache {
 
     public static class MekInFluidChemical<RECIPE extends MekanismRecipe<?> & BiPredicate<FluidStack, ChemicalStack>>
             extends
-            MekUtDoubleInputRecipeCache<FluidStack, FluidStackIngredient, ChemicalStack, ChemicalStackIngredient, RECIPE, FluidInputCache<RECIPE>, ChemicalInputCache<RECIPE>> {
+            MekALDoubleInputRecipeCache<FluidStack, FluidStackIngredient, ChemicalStack, ChemicalStackIngredient, RECIPE, FluidInputCache<RECIPE>, ChemicalInputCache<RECIPE>> {
 
         protected MekInFluidChemical(MekALRecipeType<?, RECIPE, ?> recipeType,
                 Function<RECIPE, FluidStackIngredient> inputAExtractor,

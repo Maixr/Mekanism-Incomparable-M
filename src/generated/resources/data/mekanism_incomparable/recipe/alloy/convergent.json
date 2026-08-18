@@ -2,7 +2,7 @@
   "type": "mekanism:metallurgic_infusing",
   "chemical_input": {
     "amount": 160,
-    "chemical": "mekanism_utilities:singularity"
+    "chemical": "mekanism_utilities:refined_lapis_lazuli"
   },
   "item_input": {
     "count": 8,

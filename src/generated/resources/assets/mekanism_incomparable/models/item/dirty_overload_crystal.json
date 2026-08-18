@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "mekanism_incomparable:item/crystal/overload",
-    "layer1": "mekanism_incomparable:item/crystal/dirty"
-  }
-}

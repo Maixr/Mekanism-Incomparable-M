@@ -2,7 +2,7 @@ package com.takenokoshi.mekin.recipe.building;
 
 import java.util.function.Function;
 
-import com.fxd927.mekanismelements.common.registries.MSItems;
+import fixdol.mekanismelements.common.registries.MSItems;
 import com.takenokoshi.mekin.core.MekInConstants;
 import com.takenokoshi.mekin.registries.MekInItems;
 import com.takenokoshi.mekut.registries.MekUtItems;
@@ -19,15 +19,15 @@ public class StarlightRecipes {
             Function<ItemLike, Criterion<InventoryChangeTrigger.TriggerInstance>> has) {
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, MekInItems.SUPER_QUARTZ_STARLIGHT)
                 .define('a', MekInItems.SILICON_STARLIGHT)
-                .define('c', MekInItems.CERTUS_QUARTZ_STARLIGHT)
+                .define('c', MekInItems.QUARTZ_STARLIGHT)
                 .define('l', MekInItems.AMETHYST_STARLIGHT)
                 .define('r', MekInItems.QUARTZ_STARLIGHT)
-                .define('t', MekInItems.OVERLOAD_STARLIGHT)
-                .define('b', MekInItems.ENTRO_STARLIGHT)
+                .define('t', MekInItems.AMETHYST_STARLIGHT)
+                .define('b', MekInItems.QUARTZ_STARLIGHT)
                 .pattern("ata")
                 .pattern("lcr")
                 .pattern("aba")
-                .unlockedBy("unlock", has.apply(MekInItems.CERTUS_QUARTZ_STARLIGHT))
+                .unlockedBy("unlock", has.apply(MekInItems.QUARTZ_STARLIGHT))
                 .save(output, MekInConstants.rl("starlight/super_quartz"));
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, MekInItems.RADIOACTIVE_STARLIGHT)
                 .define('a', MSItems.NEUTRON_SOURCE_PELLET)

@@ -5,16 +5,13 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 import com.takenokoshi.mekin.core.MekInConstants;
-import com.takenokoshi.mekin.registries.MekInAbsoluteMachines;
+import com.takenokoshi.mekin.registries.MekInx20Machines;
+import com.takenokoshi.mekin.registries.MekMMRegistryModule;
 import com.takenokoshi.mekin.registries.MekInBlocks;
 import com.takenokoshi.mekin.registries.MekInChemicals;
 import com.takenokoshi.mekin.registries.MekInFluids;
-import com.takenokoshi.mekin.registries.MekInInfiniteMachines;
 import com.takenokoshi.mekin.registries.MekInItems;
 import com.takenokoshi.mekin.registries.MekInMachines;
-import com.takenokoshi.mekin.registries.MekInSupremeMachines;
-import com.takenokoshi.mekut.registries.MekUtFluids;
-
 import mekanism.api.text.IHasTranslationKey;
 import mekanism.common.registration.impl.DeferredChemical;
 import net.minecraft.data.PackOutput;
@@ -37,10 +34,7 @@ public class MekInEnglishLangProvider extends LanguageProvider {
         MekInFluids.FLUIDS.getBlockEntries().forEach(holder -> {
             add(holder.get(), format(holder.getId().getPath()));
         });
-        MekUtFluids.FLUIDS.getBucketEntries().forEach(holder -> {
-            add(holder.get(), format(holder.getId().getPath()));
-        });
-        MekUtFluids.FLUIDS.getFluidEntries().forEach(holder -> {
+        MekInFluids.FLUIDS.getFluidEntries().forEach(holder -> {
             add("fluid.mekanism_incomparable." + holder.getId().getPath(), format(holder.getId().getPath()));
         });
         MekInMachines.MACHINES.getMachines().forEach(machine -> {
@@ -48,17 +42,12 @@ public class MekInEnglishLangProvider extends LanguageProvider {
             add("container.mekanism_incomparable." + machine.getBlock().getId().getPath(),
                     format(machine.getBlock().getId().getPath()));
         });
-        MekInAbsoluteMachines.MACHINES.getMachines().forEach(machine -> {
+        MekInx20Machines.MACHINES.getMachines().forEach(machine -> {
             add(machine.getBlock().get(), format(machine.getBlock().getId().getPath()));
             add("container.mekanism_incomparable." + machine.getBlock().getId().getPath(),
                     format(machine.getBlock().getId().getPath()));
         });
-        MekInSupremeMachines.MACHINES.getMachines().forEach(machine -> {
-            add(machine.getBlock().get(), format(machine.getBlock().getId().getPath()));
-            add("container.mekanism_incomparable." + machine.getBlock().getId().getPath(),
-                    format(machine.getBlock().getId().getPath()));
-        });
-        MekInInfiniteMachines.MACHINES.getMachines().forEach(machine -> {
+        MekMMRegistryModule.MACHINES.getMachines().forEach(machine -> {
             add(machine.getBlock().get(), format(machine.getBlock().getId().getPath()));
             add("container.mekanism_incomparable." + machine.getBlock().getId().getPath(),
                     format(machine.getBlock().getId().getPath()));
@@ -79,19 +68,13 @@ public class MekInEnglishLangProvider extends LanguageProvider {
         add("dimension.minecraft.the_end", "The End");
         List.of(new DeferredChemical[] {
                 MekInChemicals.NULL,
-                MekInChemicals.COSMOS_ETHER,
-                MekInChemicals.THUNDERCLOUD,
-                MekInChemicals.EXTREME_HIGH_VOLTAGE_LIGHTNING,
-                MekInChemicals.HIGH_VOLTAGE_LIGHTNING,
                 MekInChemicals.CLEAN_OVERLOAD_SLURRY,
                 MekInChemicals.DIRTY_OVERLOAD_SLURRY,
                 MekInChemicals.AMETHYST_PLASMA,
-                MekInChemicals.CERTUS_QUARTZ_PLASMA,
                 MekInChemicals.COAL_PLASMA,
                 MekInChemicals.COPPER_PLASMA,
                 MekInChemicals.DIAMOND_PLASMA,
                 MekInChemicals.EMERALD_PLASMA,
-                MekInChemicals.ENTRO_PLASMA,
                 MekInChemicals.FLUORITE_PLASMA,
                 MekInChemicals.GOLD_PLASMA,
                 MekInChemicals.IRON_PLASMA,
@@ -100,7 +83,6 @@ public class MekInEnglishLangProvider extends LanguageProvider {
                 MekInChemicals.NAQUADAH_PLASMA,
                 MekInChemicals.NETHERITE_PLASMA,
                 MekInChemicals.OSMIUM_PLASMA,
-                MekInChemicals.OVERLOAD_PLASMA,
                 MekInChemicals.SILICON_PLASMA,
                 MekInChemicals.QUARTZ_PLASMA,
                 MekInChemicals.REDSTONE_PLASMA,
@@ -108,24 +90,8 @@ public class MekInEnglishLangProvider extends LanguageProvider {
                 MekInChemicals.URANIUM_PLASMA,
                 MekInChemicals.POTASSIUM_HYPOCHLORITE,
                 MekInChemicals.POTASSIUM_CHLORATE,
-                MekInChemicals.AMETHYST,
-                MekInChemicals.CERTUS_QUARTZ,
-                MekInChemicals.COAL,
-                MekInChemicals.COPPER,
-                MekInChemicals.EMERALD,
-                MekInChemicals.ENTRO,
-                MekInChemicals.FLUORITE,
-                MekInChemicals.OVERLOAD,
-                MekInChemicals.SILICON,
-                MekInChemicals.IRON,
-                MekInChemicals.LAPIS_LAZULI,
-                MekInChemicals.NAQUADAH,
-                MekInChemicals.QUARTZ,
                 MekInChemicals.TITANIUM,
                 MekInChemicals.SILVER,
-                MekInChemicals.ELECTRINE,
-                MekInChemicals.SCARLET_SILVER,
-                MekInChemicals.OBLIVION_SINGULARITY,
         }).forEach(this::addChemical);
 
         addLang(MekInMachines.CHEMICAL_EXTRACTOR.descriptionEntry,
@@ -134,24 +100,20 @@ public class MekInEnglishLangProvider extends LanguageProvider {
                 "Leaches raw ores with lava and aqua regia, producing dirty crystals.");
         addLang(MekInMachines.CHEMICAL_REFINER.descriptionEntry,
                 "Uses potassium chlorate to refine crystals into their final materials.");
-        addLang(MekInMachines.COMPACT_ANTIMATTER_PROTOMOLECULAR_TRANSMUTATOR.descriptionEntry,
-                "Antimatter Protomolecular Transmutator in a single block size");
         addLang(MekInMachines.FLUX_CONDENSER.descriptionEntry,
                 "Condense Energy To Flux");
-        addLang(MekInMachines.LIGHTNING_FABRICATOR.descriptionEntry,
-                "A versatile fabrication machine capable of performing Lightning Simulation, Combining, Alloying, and other custom fabrication processes.");
-        addLang(MekInMachines.LIGHTNING_MATERIALIZER.descriptionEntry,
-                "Converts stored lightning from the ME Network into Chemical Lightning for use in advanced fabrication processes.");
-        addLang(MekInMachines.LIGHTNING_RECOLLECTOR.descriptionEntry,
-                "Converts Chemical Lightning into stored lightning within the ME Network.");
-        addLang(MekInMachines.LIGHTNING_TRANSFORMER.descriptionEntry, "Look JEI.");
         addLang(MekInMachines.TEPS.descriptionEntry,
                 "WIP");
     }
 
     private static String format(String name) {
 
-        String[] split = name.split("_");
+        String[] split = name
+                .replace("generation_2", "Generation II")
+                .replace("generation_3", "Generation III")
+                .replace("generation_5", "Generation V")
+                .replace("generation_7", "Generation VII")
+                .split("_");
 
         return Arrays.stream(split)
                 .map(s -> Character.toUpperCase(s.charAt(0)) + s.substring(1))

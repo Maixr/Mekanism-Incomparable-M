@@ -1,0 +1,26 @@
+{
+  "type": "mekanism_utilities:small_digital_reaction_chamber",
+  "chemical_input": {
+    "amount": 64000,
+    "chemical": "mekanism_incomparable:silver"
+  },
+  "duration": 100,
+  "fluid_input": {
+    "amount": 20000,
+    "tag": "c:lava"
+  },
+  "item_output": {
+    "count": 1,
+    "id": "mekanism_incomparable:photonic_alloy"
+  },
+  "list_item_input": [
+    {
+      "count": 4,
+      "item": "mekanism_incomparable:neutron_alloy"
+    },
+    {
+      "count": 1,
+      "item": "mekanism:pellet_antimatter"
+    }
+  ]
+}

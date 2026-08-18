@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:metallurgic_infusing",
+  "chemical_input": {
+    "amount": 40000,
+    "chemical": "mekanism_utilities:glowstone"
+  },
+  "item_input": {
+    "count": 16,
+    "item": "mekanism_utilities:stardust_alloy"
+  },
+  "output": {
+    "count": 1,
+    "id": "mekanism_incomparable:luminous_alloy"
+  },
+  "per_tick_usage": false
+}

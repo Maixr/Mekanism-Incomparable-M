@@ -5,8 +5,8 @@
     "chemical": "mekanism:antimatter"
   },
   "item_input": {
-    "count": 1,
-    "item": "extendedae_plus:oblivion_singularity"
+    "count": 160000,
+    "item": "mekanism:pellet_plutonium"
   },
   "output": {
     "amount": 1,

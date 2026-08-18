@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "a": {
+      "item": "mekanism:alloy_infused"
+    },
+    "b": {
+      "item": "mekanism:basic_control_circuit"
+    },
+    "c": {
+      "item": "mekanism_incomparable:control_circuit_component"
+    }
+  },
+  "pattern": [
+    "aca",
+    "cbc",
+    "aca"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:advanced_control_circuit"
+  }
+}

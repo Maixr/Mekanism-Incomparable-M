@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism_extras"
+    }
+  ],
+  "type": "mekanism:injecting",
+  "chemical_input": {
+    "amount": 1,
+    "chemical": "mekanism:hydrogen_chloride"
+  },
+  "item_input": {
+    "count": 1,
+    "tag": "c:raw_materials/naquadah"
+  },
+  "output": {
+    "count": 48,
+    "id": "mekanism_extras:shard_naquadah"
+  },
+  "per_tick_usage": true
+}

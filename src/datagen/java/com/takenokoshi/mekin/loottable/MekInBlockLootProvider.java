@@ -2,11 +2,10 @@ package com.takenokoshi.mekin.loottable;
 
 import java.util.List;
 
-import com.takenokoshi.mekin.registries.MekInAbsoluteMachines;
+import com.takenokoshi.mekin.registries.MekInx20Machines;
+import com.takenokoshi.mekin.registries.MekMMRegistryModule;
 import com.takenokoshi.mekin.registries.MekInBlocks;
-import com.takenokoshi.mekin.registries.MekInInfiniteMachines;
 import com.takenokoshi.mekin.registries.MekInMachines;
-import com.takenokoshi.mekin.registries.MekInSupremeMachines;
 
 import mekanism.common.registration.impl.BlockRegistryObject;
 import net.minecraft.core.HolderLookup;
@@ -33,25 +32,17 @@ public class MekInBlockLootProvider extends BaseBlockLootTables {
     protected void generate() {
 
         dropSelfWithContents(MekInMachines.MACHINES.blockRegister.getPrimaryEntries());
-        dropSelfWithContents(MekInAbsoluteMachines.MACHINES.blockRegister.getPrimaryEntries());
-        dropSelfWithContents(MekInSupremeMachines.MACHINES.blockRegister.getPrimaryEntries());
-        dropSelfWithContents(MekInInfiniteMachines.MACHINES.blockRegister.getPrimaryEntries());
+        dropSelfWithContents(MekInx20Machines.MACHINES.blockRegister.getPrimaryEntries());
+        dropSelfWithContents(MekMMRegistryModule.MACHINES.blockRegister.getPrimaryEntries());
         List.of(new BlockRegistryObject[] {
-                MekInBlocks.ABSOLUTE_CONTROL_MATRIX,
-                MekInBlocks.ADVANCED_CONTROL_MATRIX,
-                MekInBlocks.AUGMENT_CONTROL_MATRIX,
                 MekInBlocks.BASIC_CONTROL_MATRIX,
-                MekInBlocks.COSMIC_CONTROL_MATRIX,
-                MekInBlocks.DENSE_CONTROL_MATRIX,
-                MekInBlocks.DIGITAL_CONTROL_MATRIX,
+                MekInBlocks.ADVANCED_CONTROL_MATRIX,
                 MekInBlocks.ELITE_CONTROL_MATRIX,
-                MekInBlocks.INFINITE_CONTROL_MATRIX,
-                MekInBlocks.MULTIVERSAL_CONTROL_MATRIX,
-                MekInBlocks.OVERCLOCKED_CONTROL_MATRIX,
-                MekInBlocks.QUANTUM_CONTROL_MATRIX,
-                MekInBlocks.STANDARD_CONTROL_MATRIX,
-                MekInBlocks.SUPREME_CONTROL_MATRIX,
                 MekInBlocks.ULTIMATE_CONTROL_MATRIX,
+                MekInBlocks.DIGITAL_CONTROL_MATRIX,
+                MekInBlocks.STANDARD_CONTROL_MATRIX,
+                MekInBlocks.AUGMENT_CONTROL_MATRIX,
+                MekInBlocks.COMET_CONTROL_MATRIX,
                 MekInBlocks.TITANIUM_CASING,
         }).forEach(this::dropSelf);
 

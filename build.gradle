@@ -131,27 +131,13 @@ dependencies {
     implementation "curse.maven:mekanism-addon-library-1607060:8527277"
     implementation "curse.maven:mekanism-water-generator-rebuild-1396471:8492800"
 
-    implementation "curse.maven:mekanism-empowered-1256390:8064666"
-    implementation "curse.maven:mekanism-empowered-core-1256399:8064667"
-    implementation "curse.maven:kotlin-for-forge-351264:7471280"
-    implementation "curse.maven:mekanism-elements-1103224:7696139"
+    implementation "curse.maven:mekanism-elements-1103224:8531162"
 
-    implementation "curse.maven:applied-energistics-2-223794:7027323"
-    implementation "curse.maven:applied-mekanistics-574300:7096962"
-    implementation "curse.maven:ae2addonlib-1366135:7222312"
-    implementation "curse.maven:advancedae-1084104:7849217"
-    implementation "curse.maven:ex-pattern-provider-892005:8025439"
-    implementation "curse.maven:mega-cells-622112:7952621"
 
     implementation "curse.maven:jei-238222:7391682"
-    implementation "curse.maven:ae2-jei-integration-1074338:7727898"
-
-    implementation "curse.maven:guideme-1173950:7127444"
-    implementation "curse.maven:geckolib-388172:7707149"
-    implementation "curse.maven:glodium-957920:5821676"
 
     //Mekanism:Utilities itself & Other Mekanism Addons
-    implementation "curse.maven:mekanism-utilities-1547038:8553742"
+    implementation "curse.maven:mekanism-utilities-1547038:8629535"
     implementation "curse.maven:mekanism-extras-1026040:7921191"
     implementation "curse.maven:evolved-mekanism-1230085:7599592"
     implementation "curse.maven:iglee-library-541199:7000755"
@@ -159,12 +145,6 @@ dependencies {
     implementation "curse.maven:mekanism-more-machine-1275257:7919872"
 
     //AE2 addons
-    implementation "curse.maven:applied-flux-965012:8204513"
-    implementation "curse.maven:extendedae-plus-1337639:8141724"
-    implementation "curse.maven:ae2-things-forge-609977:5637783"
-    implementation "curse.maven:ae2-mega-things-1150075:6203833"
-    implementation "curse.maven:ae2-lightning-tech-1527395:8458199"
-    implementation "curse.maven:insaneae-1627326:8554206"
 
     //other
     implementation "curse.maven:one-billion-stacks-1631508:8539899"

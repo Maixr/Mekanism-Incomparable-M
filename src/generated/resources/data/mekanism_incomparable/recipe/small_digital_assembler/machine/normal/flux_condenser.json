@@ -1,8 +1,8 @@
 {
   "type": "mekanism_utilities:small_digital_assembler",
   "chemical_input": {
-    "amount": 10000,
-    "chemical": "mekmm:uu_matter"
+    "amount": 8000000,
+    "chemical": "mekanism:gold"
   },
   "fluid_input": {
     "amount": 1000,
@@ -11,23 +11,15 @@
   "list_item_input": [
     {
       "count": 4,
-      "item": "emextras:infinite_multiversal_control_circuit"
-    },
-    {
-      "count": 4,
-      "item": "mekanism_extras:alloy_spectrum"
-    },
-    {
-      "count": 4,
-      "item": "evolvedmekanism:alloy_exoversal"
+      "item": "mekanism_incomparable:prime_control_circuit"
     },
     {
       "count": 8,
-      "item": "mekanism_extras:infinite_induction_cell"
+      "item": "mekanism_incomparable:photonic_alloy"
     },
     {
-      "count": 8,
-      "item": "evolvedmekanism:multiversal_induction_cell"
+      "count": 64,
+      "item": "mekanism:ultimate_induction_cell"
     },
     {
       "count": 64,
