@@ -1,13 +1,13 @@
 package com.takenokoshi.mekin.blockentity.x20machine;
 
-import com.takenokoshi.mekin.blockentity.abs.BEAbstractElectrolyticSeparator;
+import com.takenokoshi.mekin.blockentity.abs.BEMekInElectrolyticSeparator;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class BEPotentElectrolyticSeparator extends BEAbstractElectrolyticSeparator {
+public class BEPotentElectrolyticSeparator extends BEMekInElectrolyticSeparator {
 
     public BEPotentElectrolyticSeparator(Holder<Block> blockProvider, BlockPos pos, BlockState state) {
         super(blockProvider, pos, state, 20);

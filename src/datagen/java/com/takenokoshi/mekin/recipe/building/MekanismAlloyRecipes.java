@@ -124,7 +124,7 @@ public class MekanismAlloyRecipes {
                 .smallDigitalReactionChamber(MekInItems.NEUTRON_ALLOY.asStack(1), FluidStack.EMPTY,
                         ChemicalStack.EMPTY)
                 .addItemInput(MekInItems.POLONIUM_ALLOY, 4)
-                .addItemInput(MekInItems.NEUTROLIGHT_PELLET, 1)
+                .addItemInput(MekInItems.NEUTROLIGHT_PELLET, 4)
                 .setFluidInput(Tags.Fluids.LAVA, 5000)
                 .setChemicalInput(MekUtChemicals.NETHERITE.asStack(16000L))
                 .build(output, MekInConstants.rl("alloy/neutron"));
@@ -132,7 +132,7 @@ public class MekanismAlloyRecipes {
                 .smallDigitalReactionChamber(MekInItems.PHOTONIC_ALLOY.asStack(1), FluidStack.EMPTY,
                         ChemicalStack.EMPTY)
                 .addItemInput(MekInItems.NEUTRON_ALLOY, 4)
-                .addItemInput(MekanismItems.ANTIMATTER_PELLET, 1)
+                .addItemInput(MekanismItems.ANTIMATTER_PELLET, 4)
                 .setFluidInput(Tags.Fluids.LAVA, 20000)
                 .setChemicalInput(MekInChemicals.SILVER.asStack(64000L))
                 .build(output, MekInConstants.rl("alloy/photonic"));

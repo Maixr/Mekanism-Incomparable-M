@@ -9,6 +9,7 @@ import com.takenokoshi.mekin.registries.MekInBlocks;
 import com.takenokoshi.mekin.registries.MekInChemicals;
 import com.takenokoshi.mekin.registries.MekInCreativeTabs;
 import com.takenokoshi.mekin.registries.MekInFluids;
+import com.takenokoshi.mekin.registries.MekInGen7Machines;
 import com.takenokoshi.mekin.registries.MekInItems;
 import com.takenokoshi.mekin.registries.MekInMachines;
 import com.takenokoshi.mekin.registries.MekInRecipeSerializers;
@@ -38,6 +39,7 @@ public class MekIn {
         MekInFluids.FLUIDS.register(modEventBus);
         MekInMachines.MACHINES.register(modEventBus);
         MekInx20Machines.MACHINES.register(modEventBus);
+        MekInGen7Machines.MACHINES.register(modEventBus);
         MekInCreativeTabs.CREATIVE_TABS.register(modEventBus);
         MekInRecipeTypes.RECIPE_TYPES.register(modEventBus);
         MekInRecipeSerializers.RECIPE_SERIALIZERS.register(modEventBus);

@@ -35,7 +35,6 @@ import net.neoforged.fml.event.config.ModConfigEvent;
 import net.neoforged.fml.util.ObfuscationReflectionHelper;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 
-@SuppressWarnings("removal")
 @EventBusSubscriber(modid = MekInConstants.MODID, bus = EventBusSubscriber.Bus.MOD)
 public class MekInDatagen {
 

@@ -15,6 +15,7 @@ import com.takenokoshi.mekin.recipe_viewer.recipe.MeteorCollectorRVRecipe;
 import com.takenokoshi.mekin.recipe_viewer.type.MekInRecipeViewerRecipeType;
 import com.takenokoshi.mekin.registries.MekInx20Machines;
 import com.takenokoshi.mekin.registries.MekInBlocks;
+import com.takenokoshi.mekin.registries.MekInGen7Machines;
 import com.takenokoshi.mekin.registries.MekInItems;
 import com.takenokoshi.mekin.registries.MekInMachines;
 import com.takenokoshi.mekin.registries.MekInRecipeTypes;
@@ -117,79 +118,92 @@ public class MekInJEIPlugin implements IModPlugin {
         });
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.BOILER),
-                List.of(MekInx20Machines.POTENT_BOILER));
+                List.of(MekInx20Machines.POTENT_BOILER, MekInGen7Machines.GENERATION_7_BOILER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.CRYSTALLIZING),
-                List.of(MekInx20Machines.APEX_CHEMICAL_CRYSTALLIZER));
+                List.of(MekInx20Machines.APEX_CHEMICAL_CRYSTALLIZER,
+                        MekInGen7Machines.GENERATION_7_CHEMICAL_CRYSTALLIZER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(MekUtRecipeViewerRecipeType.CHEMICAL_CUT),
-                List.of(MekInx20Machines.PRIME_CHEMICAL_CUTTER));
+                List.of(MekInx20Machines.PRIME_CHEMICAL_CUTTER, MekInGen7Machines.GENERATION_7_CHEMICAL_CUTTER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.DISSOLUTION),
-                List.of(MekInx20Machines.APEX_CHEMICAL_DISSOLUTION_CHAMBER));
+                List.of(MekInx20Machines.APEX_CHEMICAL_DISSOLUTION_CHAMBER,
+                        MekInGen7Machines.GENERATION_7_CHEMICAL_DISSOLUTION_CHAMBER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.CHEMICAL_INFUSING),
-                List.of(MekInx20Machines.ENHANCED_CHEMICAL_INFUSER));
+                List.of(MekInx20Machines.ENHANCED_CHEMICAL_INFUSER, MekInGen7Machines.GENERATION_7_CHEMICAL_INFUSER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.INJECTING),
-                List.of(MekInx20Machines.PRIME_CHEMICAL_INJECTION_CHAMBER));
+                List.of(MekInx20Machines.PRIME_CHEMICAL_INJECTION_CHAMBER,
+                        MekInGen7Machines.GENERATION_7_CHEMICAL_INJECTION_CHAMBER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.WASHING),
-                List.of(MekInx20Machines.APEX_CHEMICAL_WASHER));
+                List.of(MekInx20Machines.APEX_CHEMICAL_WASHER, MekInGen7Machines.GENERATION_7_CHEMICAL_WASHER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.CRUSHING),
-                List.of(MekInx20Machines.ENHANCED_CRUSHER));
+                List.of(MekInx20Machines.ENHANCED_CRUSHER, MekInGen7Machines.GENERATION_7_CRUSHER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.SEPARATING),
-                List.of(MekInx20Machines.POTENT_ELECTROLYTIC_SEPARATOR));
+                List.of(MekInx20Machines.POTENT_ELECTROLYTIC_SEPARATOR,
+                        MekInGen7Machines.GENERATION_7_ELECTROLYTIC_SEPARATOR));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(MekUtRecipeViewerRecipeType.TWEAKED_SMELLTING),
-                List.of(MekInx20Machines.ENHANCED_ENERIZED_SMELTER));
+                List.of(MekInx20Machines.ENHANCED_ENERGIZED_SMELTER, MekInGen7Machines.GENERATION_7_ENERGIZED_SMELTER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.ENRICHING),
-                List.of(MekInx20Machines.ENHANCED_ENRICHMENT_CHAMBER));
+                List.of(MekInx20Machines.ENHANCED_ENRICHMENT_CHAMBER,
+                        MekInGen7Machines.GENERATION_7_ENRICHMENT_CHAMBER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(GeneratorsRVRecipeType.FISSION),
-                List.of(MekInx20Machines.PRIME_FISSION_REACTOR));
+                List.of(MekInx20Machines.PRIME_FISSION_REACTOR, MekInGen7Machines.GENERATION_7_FISSION_REACTOR));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(MekUtRecipeViewerRecipeType.FISSION_REACTOR),
-                List.of(MekInx20Machines.PRIME_FISSION_REACTOR));
+                List.of(MekInx20Machines.PRIME_FISSION_REACTOR, MekInGen7Machines.GENERATION_7_FISSION_REACTOR));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(MekUtRecipeViewerRecipeType.ICE_MAKING),
-                List.of(MekInx20Machines.POTENT_ICE_MAKER));
+                List.of(MekInx20Machines.POTENT_ICE_MAKER, MekInGen7Machines.GENERATION_7_ICE_MAKER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(MekUtRecipeViewerRecipeType.LAZER_COMPRESS),
-                List.of(MekInx20Machines.APEX_LAZER_COMPRESS_NUCLEO_SYNTHESIZER));
+                List.of(MekInx20Machines.APEX_LAZER_COMPRESS_NUCLEO_SYNTHESIZER,
+                        MekInGen7Machines.GENERATION_7_LAZER_COMPRESS_NUCLEO_SYNTHESIZER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.COMPRESSING),
-                List.of(MekInx20Machines.POTENT_OSMIUM_COMPRESSOR));
+                List.of(MekInx20Machines.POTENT_OSMIUM_COMPRESSOR, MekInGen7Machines.GENERATION_7_OSMIUM_COMPRESSOR));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.PAINTING),
-                List.of(MekInx20Machines.POTENT_PAINTING_MACHINE));
+                List.of(MekInx20Machines.POTENT_PAINTING_MACHINE, MekInGen7Machines.GENERATION_7_PAINTING_MACHINE));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.SAWING),
-                List.of(MekInx20Machines.ENHANCED_PRECISION_SAWMILL));
+                List.of(MekInx20Machines.ENHANCED_PRECISION_SAWMILL, MekInGen7Machines.GENERATION_7_PRECISION_SAWMILL));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.PURIFYING),
-                List.of(MekInx20Machines.POTENT_PURIFICATION_CHAMBER));
+                List.of(MekInx20Machines.POTENT_PURIFICATION_CHAMBER,
+                        MekInGen7Machines.GENERATION_7_PURIFICATION_CHAMBER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.CONDENSENTRATING),
-                List.of(MekInx20Machines.ENHANCED_ROTARY_CONDENSENTRATOR));
+                List.of(MekInx20Machines.ENHANCED_ROTARY_CONDENSENTRATOR,
+                        MekInGen7Machines.GENERATION_7_ROTARY_CONDENSENTRATOR));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.DECONDENSENTRATING),
-                List.of(MekInx20Machines.ENHANCED_ROTARY_CONDENSENTRATOR));
+                List.of(MekInx20Machines.ENHANCED_ROTARY_CONDENSENTRATOR,
+                        MekInGen7Machines.GENERATION_7_ROTARY_CONDENSENTRATOR));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(MekUtRecipeViewerRecipeType.SMALL_DIGITAL_ASSEMBLER),
-                List.of(MekInx20Machines.POTENT_SMALL_DIGITAL_ASSEMBLER));
+                List.of(MekInx20Machines.POTENT_SMALL_DIGITAL_ASSEMBLER,
+                        MekInGen7Machines.GENERATION_7_SMALL_DIGITAL_ASSEMBLER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(MekUtRecipeViewerRecipeType.SMALL_DIGITAL_REACTION_CHAMBER),
-                List.of(MekInx20Machines.PRIME_SMALL_DIGITAL_REACTION_CAHMBER));
+                List.of(MekInx20Machines.PRIME_SMALL_DIGITAL_REACTION_CHAMBER,
+                        MekInGen7Machines.GENERATION_7_SMALL_DIGITAL_REACTION_CHAMBER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(MekUtRecipeViewerRecipeType.SPS),
-                List.of(MekInx20Machines.APEX_SUPERCRITICAL_PHASE_SHIFTER));
+                List.of(MekInx20Machines.APEX_SUPERCRITICAL_PHASE_SHIFTER,
+                        MekInGen7Machines.GENERATION_7_SUPERCRITICAL_PHASE_SHIFTER));
         CatalystRegistryHelper.register(registration,
                 MekanismJEI.genericRecipeType(RecipeViewerRecipeType.EVAPORATING),
-                List.of(MekInx20Machines.POTENT_THERMAL_EVAPORATION_PLANT));
+                List.of(MekInx20Machines.POTENT_THERMAL_EVAPORATION_PLANT,
+                        MekInGen7Machines.GENERATION_7_THERMAL_EVAPORATION_PLANT));
     }
 
 }

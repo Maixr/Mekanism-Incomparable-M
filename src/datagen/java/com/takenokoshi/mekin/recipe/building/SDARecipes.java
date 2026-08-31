@@ -188,7 +188,7 @@ public class SDARecipes {
                         "crusher"),
                 new MachineData(
                         MekUtMachines.TWEAKED_ENERGIZED_SMELTER,
-                        MekInx20Machines.ENHANCED_ENERIZED_SMELTER,
+                        MekInx20Machines.ENHANCED_ENERGIZED_SMELTER,
                         "energized_smelter"),
                 new MachineData(
                         MekanismBlocks.ENRICHMENT_CHAMBER,
@@ -261,7 +261,7 @@ public class SDARecipes {
                         "fission_reactor"),
                 new MachineData(
                         MekUtMachines.SMALL_DIGITAL_REACTION_CHAMBER,
-                        MekInx20Machines.PRIME_SMALL_DIGITAL_REACTION_CAHMBER,
+                        MekInx20Machines.PRIME_SMALL_DIGITAL_REACTION_CHAMBER,
                         "small_digital_reaction_chamber"),
         });
         APEX_MACHINES = List.of(new MachineData[] {

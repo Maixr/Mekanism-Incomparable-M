@@ -30,6 +30,8 @@ public class MekInCreativeTabs {
                         CreativeTabDeferredRegister.addToDisplay(MekInMachines.MACHINES.blockRegister, output);
                         CreativeTabDeferredRegister.addToDisplay(MekInx20Machines.MACHINES.blockRegister,
                                 output);
+                        CreativeTabDeferredRegister.addToDisplay(MekInGen7Machines.MACHINES.blockRegister,
+                                output);
                         if (ModList.get().isLoaded("mekmm")) {
                             addMoreMachineModlue(output);
                         }

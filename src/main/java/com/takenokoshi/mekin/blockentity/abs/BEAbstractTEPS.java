@@ -109,7 +109,6 @@ public abstract class BEAbstractTEPS extends BEMultiScaledProgressMachine<ItemSt
         };
     }
 
-    @SuppressWarnings("removal")
     @NotNull
     @Override
     public IChemicalTankHolder getInitialChemicalTanks(IContentsListener listener,

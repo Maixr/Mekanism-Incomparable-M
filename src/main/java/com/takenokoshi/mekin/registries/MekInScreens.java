@@ -2,6 +2,7 @@ package com.takenokoshi.mekin.registries;
 
 import com.takenokoshi.mekaddonlib.registration.MachineRegistryObject;
 import com.takenokoshi.mekin.blockentity.abs.BEAbstractTEPS;
+import com.takenokoshi.mekin.blockentity.gen7.*;
 import com.takenokoshi.mekin.blockentity.machine.*;
 import com.takenokoshi.mekin.blockentity.x20machine.*;
 import com.takenokoshi.mekin.gui.machine.*;
@@ -33,17 +34,17 @@ public class MekInScreens {
         registerMachineGui(event, MekInx20Machines.PRIME_CHEMICAL_CUTTER,
                 GuiChemicalCutter<BEPrimeChemicalCutter>::new);
         registerMachineGui(event, MekInx20Machines.ENHANCED_CHEMICAL_INFUSER,
-                GuiAbsoluteChemicalInfuser<BEEnhancedChemicalInfuser>::new);
+                GuiMekInChemicalInfuser<BEEnhancedChemicalInfuser>::new);
         registerMachineGui(event, MekInx20Machines.PRIME_CHEMICAL_INJECTION_CHAMBER,
                 GuiChemicalCutter<BEPrimeChemicalInjectionChamber>::new);
         registerMachineGui(event, MekInx20Machines.ENHANCED_CRUSHER,
-                GuiItemStackToItemStackMachine<BEEnhancedCrusher>::new);
+                GuiMekInItemStackToItemStackMachine<BEEnhancedCrusher>::new);
         registerMachineGui(event, MekInx20Machines.POTENT_ELECTROLYTIC_SEPARATOR,
-                GuiAbsoluteElectrolyticSeparator<BEPotentElectrolyticSeparator>::new);
-        registerMachineGui(event, MekInx20Machines.ENHANCED_ENERIZED_SMELTER,
-                GuiTweakedEnergizedSmelter<BEEnhancedEnergizedSmelter>::new);
+                GuiMekInElectrolyticSeparator<BEPotentElectrolyticSeparator>::new);
+        registerMachineGui(event, MekInx20Machines.ENHANCED_ENERGIZED_SMELTER,
+                GuiMekUtEnergizedSmelter<BEEnhancedEnergizedSmelter>::new);
         registerMachineGui(event, MekInx20Machines.ENHANCED_ENRICHMENT_CHAMBER,
-                GuiItemStackToItemStackMachine<BEEnhancedEnrichmentChamber>::new);
+                GuiMekInItemStackToItemStackMachine<BEEnhancedEnrichmentChamber>::new);
         registerMachineGui(event, MekInx20Machines.PRIME_FISSION_REACTOR,
                 GuiCompactFissionReactor<BEPrimeFissionReactor>::new);
         registerMachineGui(event, MekInx20Machines.POTENT_ICE_MAKER,
@@ -53,30 +54,78 @@ public class MekInScreens {
         registerMachineGui(event, MekInx20Machines.POTENT_OSMIUM_COMPRESSOR,
                 GuiChemicalCutter<BEPotentOsmiumCompressor>::new);
         registerMachineGui(event, MekInx20Machines.POTENT_PAINTING_MACHINE,
-                GuiAbsolutePaintingMachine<BEPotentPaintingMachine>::new);
+                GuiMekInPaintingMachine<BEPotentPaintingMachine>::new);
         registerMachineGui(event, MekInx20Machines.ENHANCED_PRECISION_SAWMILL,
-                GuiItemStackToItemStackMachine<BEEnhancedPrecisionSawmill>::new);
+                GuiMekInItemStackToItemStackMachine<BEEnhancedPrecisionSawmill>::new);
         registerMachineGui(event, MekInx20Machines.POTENT_PURIFICATION_CHAMBER,
                 GuiChemicalCutter<BEPotentPurificationChamber>::new);
         registerMachineGui(event, MekInx20Machines.ENHANCED_ROTARY_CONDENSENTRATOR,
-                GuiAbsoluteRotaryCondensentrator<BEEnhancedRotaryCondensentrator>::new);
+                GuiMekInRotaryCondensentrator<BEEnhancedRotaryCondensentrator>::new);
         registerMachineGui(event, MekInx20Machines.POTENT_SMALL_DIGITAL_ASSEMBLER,
                 GuiSmallDigitalAssembler<BEPotentSmallDigitalAssembler>::new);
-        registerMachineGui(event, MekInx20Machines.PRIME_SMALL_DIGITAL_REACTION_CAHMBER,
+        registerMachineGui(event, MekInx20Machines.PRIME_SMALL_DIGITAL_REACTION_CHAMBER,
                 GuiSmallDigitalReactionChamber<BEPrimeSmallDigitalReactionChamber>::new);
         registerMachineGui(event, MekInx20Machines.POTENT_THERMAL_EVAPORATION_PLANT,
                 GuiCompactThermalEvaporationPlant<BEPotentTEP>::new);
 
         registerMachineGui(event, MekInx20Machines.APEX_CHEMICAL_CRYSTALLIZER,
-                GuiSupremeChemicalCrystallizer<BEApexChemicalCrystallizer>::new);
+                GuiMekInChemicalCrystallizer<BEApexChemicalCrystallizer>::new);
         registerMachineGui(event, MekInx20Machines.APEX_CHEMICAL_DISSOLUTION_CHAMBER,
                 GuiAET<BEApexChemicalDissolutionChamber>::new);
         registerMachineGui(event, MekInx20Machines.APEX_CHEMICAL_WASHER,
-                GuiSupremeChemicalWasher<BEApexChemicalWasher>::new);
+                GuiMekInChemicalWasher<BEApexChemicalWasher>::new);
         registerMachineGui(event, MekInx20Machines.APEX_LAZER_COMPRESS_NUCLEO_SYNTHESIZER,
                 GuiBiChemicalToChemicalMachine<BEApexLCNS>::new);
         registerMachineGui(event, MekInx20Machines.APEX_SUPERCRITICAL_PHASE_SHIFTER,
                 GuiCompactSPS<BEApexSPS>::new);
+
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_BOILER, GuiCompactBoiler<BEGen7Boiler>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_CHEMICAL_CRYSTALLIZER,
+                GuiMekInChemicalCrystallizer<BEGen7ChemicalCrystallizer>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_CHEMICAL_CUTTER,
+                GuiChemicalCutter<BEGen7ChemicalCutter>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_CHEMICAL_DISSOLUTION_CHAMBER,
+                GuiAET<BEGen7ChemicalDissolutionChamber>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_CHEMICAL_INFUSER,
+                GuiMekInChemicalInfuser<BEGen7ChemicalInfuser>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_CHEMICAL_INJECTION_CHAMBER,
+                GuiChemicalCutter<BEGen7ChemicalInjectionChamber>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_CHEMICAL_WASHER,
+                GuiMekInChemicalWasher<BEGen7ChemicalWasher>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_CRUSHER,
+                GuiMekInItemStackToItemStackMachine<BEGen7Crusher>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_ELECTROLYTIC_SEPARATOR,
+                GuiMekInElectrolyticSeparator<BEGen7ElectrolyticSeparator>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_ENERGIZED_SMELTER,
+                GuiMekUtEnergizedSmelter<BEGen7EnergizedSmelter>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_ENRICHMENT_CHAMBER,
+                GuiMekInItemStackToItemStackMachine<BEGen7EnrichmentChamber>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_FISSION_REACTOR,
+                GuiCompactFissionReactor<BEGen7FissionReactor>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_ICE_MAKER,
+                GuiFluidToObjectMachine<BEGen7IceMaker>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_INDUSTRIAL_TURBINE,
+                GuiCompactIndustrialTurbine<BEGen7IndustrialTurbine>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_LAZER_COMPRESS_NUCLEO_SYNTHESIZER,
+                GuiBiChemicalToChemicalMachine<BEGen7LCNS>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_OSMIUM_COMPRESSOR,
+                GuiChemicalCutter<BEGen7OsmiumCompressor>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_PAINTING_MACHINE,
+                GuiMekInPaintingMachine<BEGen7PaintingMachine>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_PRECISION_SAWMILL,
+                GuiMekInItemStackToItemStackMachine<BEGen7PrecisionSawmill>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_PURIFICATION_CHAMBER,
+                GuiChemicalCutter<BEGen7PurificationChamber>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_ROTARY_CONDENSENTRATOR,
+                GuiMekInRotaryCondensentrator<BEGen7RotaryCondensentrator>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_SMALL_DIGITAL_ASSEMBLER,
+                GuiSmallDigitalAssembler<BEGen7SmallDigitalAssembler>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_SMALL_DIGITAL_REACTION_CHAMBER,
+                GuiSmallDigitalReactionChamber<BEGen7SmallDigitalReactionChamber>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_SUPERCRITICAL_PHASE_SHIFTER,
+                GuiCompactSPS<BEGen7SPS>::new);
+        registerMachineGui(event, MekInGen7Machines.GENERATION_7_THERMAL_EVAPORATION_PLANT,
+                GuiCompactThermalEvaporationPlant<BEGen7TEP>::new);
     }
 
     public static <BE extends TileEntityMekanism, CONTAINER extends MekanismTileContainer<BE>, GUI extends Screen & MenuAccess<CONTAINER>> void registerMachineGui(

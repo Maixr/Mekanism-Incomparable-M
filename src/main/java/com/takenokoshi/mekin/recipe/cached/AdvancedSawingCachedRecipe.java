@@ -2,8 +2,8 @@ package com.takenokoshi.mekin.recipe.cached;
 
 import java.util.function.BooleanSupplier;
 
-import com.takenokoshi.mekin.recipe.output.MekInChanceOutput;
 import com.takenokoshi.mekut.recipe.cached.BasicCachedRecipe;
+import com.takenokoshi.mekut.recipe.output.MekUtChanceOutput;
 
 import mekanism.api.recipes.SawmillRecipe;
 import mekanism.api.recipes.inputs.IInputHandler;
@@ -14,15 +14,15 @@ public class AdvancedSawingCachedRecipe extends BasicCachedRecipe<SawmillRecipe>
 
     private final IInputHandler<ItemStack> inputHandler;
     private final IOutputHandler<ItemStack> mainOutputHandler;
-    private final IOutputHandler<MekInChanceOutput> subOutputHandler;
+    private final IOutputHandler<MekUtChanceOutput> subOutputHandler;
 
     private ItemStack recipeInput = ItemStack.EMPTY;
     private ItemStack mainOutput = ItemStack.EMPTY;
-    private MekInChanceOutput subOutput = MekInChanceOutput.EMPTY;
+    private MekUtChanceOutput subOutput = MekUtChanceOutput.EMPTY;
 
     public AdvancedSawingCachedRecipe(SawmillRecipe recipe, BooleanSupplier recheckAllErrors,
             IInputHandler<ItemStack> inputHandler, IOutputHandler<ItemStack> mainOutputHandler,
-            IOutputHandler<MekInChanceOutput> subOutputHandler) {
+            IOutputHandler<MekUtChanceOutput> subOutputHandler) {
         super(recipe, recheckAllErrors);
         this.inputHandler = inputHandler;
         this.mainOutputHandler = mainOutputHandler;
@@ -44,7 +44,7 @@ public class AdvancedSawingCachedRecipe extends BasicCachedRecipe<SawmillRecipe>
         }
         var recipeOutput = recipe.getOutput(recipeInput);
         mainOutput = recipeOutput.getMainOutput();
-        subOutput = new MekInChanceOutput(recipeOutput.getMaxSecondaryOutput(), recipe.getSecondaryChance());
+        subOutput = new MekUtChanceOutput(recipeOutput.getMaxSecondaryOutput(), recipe.getSecondaryChance());
         mainOutputHandler.calculateOperationsCanSupport(tracker, mainOutput);
         subOutputHandler.calculateOperationsCanSupport(tracker, subOutput);
     }

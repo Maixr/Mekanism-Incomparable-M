@@ -2,7 +2,7 @@ package com.takenokoshi.mekin.gui.machine;
 
 import org.jetbrains.annotations.NotNull;
 
-import com.takenokoshi.mekin.blockentity.interfaces.ISimpleItemStackChemicalToChemicalMachine;
+import com.takenokoshi.mekin.blockentity.interfaces.IMekInItemStackChemicalToChemicalMachine;
 import com.takenokoshi.mekut.blockentity.interfaces.IHasMachineEnergyContainer;
 
 import mekanism.api.recipes.cache.CachedRecipe.OperationTracker.RecipeError;
@@ -23,7 +23,7 @@ import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
 
-public class GuiAET<BE extends TileEntityMekanism & ISideConfiguration & ISimpleItemStackChemicalToChemicalMachine & IHasMachineEnergyContainer>
+public class GuiAET<BE extends TileEntityMekanism & ISideConfiguration & IMekInItemStackChemicalToChemicalMachine & IHasMachineEnergyContainer>
         extends GuiConfigurableTile<BE, MekanismTileContainer<BE>> {
     private GuiElement inputGauge;
 

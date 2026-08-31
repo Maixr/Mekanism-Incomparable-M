@@ -8,7 +8,6 @@ import java.util.function.Consumer;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
-import com.jerry.mekextras.api.ExtraUpgrade;
 import com.takenokoshi.mekaddonlib.blockentity.base.BEMultiScaledProgressMachine;
 import com.takenokoshi.mekaddonlib.blockentity.interfaces.IHasGuiSizeOffset;
 import com.takenokoshi.mekaddonlib.capabilities.energy.VariableUsageMachineEnergyContainer;
@@ -34,7 +33,6 @@ import com.takenokoshi.mekut.recipe.output.ItemOutputHandler;
 import mekanism.api.AutomationType;
 import mekanism.api.IContentsListener;
 import mekanism.api.RelativeSide;
-import mekanism.api.Upgrade;
 import mekanism.api.chemical.BasicChemicalTank;
 import mekanism.api.chemical.IChemicalTank;
 import mekanism.api.chemical.attribute.ChemicalAttributeValidator;
@@ -271,20 +269,6 @@ public abstract class BEAbstractChemicalLeachingChamber
     @Override
     public @Nullable ItemStackFluidChemicalToItemStackRecipe getRecipe(int arg0) {
         return findFirstRecipe(itemInputHandler, fluidInputHandler, chemicalInputHandler);
-    }
-
-    @Override
-    public void recalculateUpgrades(Upgrade upgrade) {
-        if (upgrade == ExtraUpgrade.STACK) {
-            recaluculateProcessingSpeed();
-        }
-        super.recalculateUpgrades(upgrade);
-    }
-
-    @Override
-    protected void recaluculateProcessingSpeed() {
-        super.recaluculateProcessingSpeed();
-        operationsPerTick = operationsPerTick << upgradeComponent.getUpgrades(ExtraUpgrade.STACK);
     }
 
     @Override

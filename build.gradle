@@ -128,7 +128,7 @@ dependencies {
     implementation "curse.maven:mekanism-additions-345425:7904060"
     implementation "curse.maven:mekanism-tools-268567:7904062"
     
-    implementation "curse.maven:mekanism-addon-library-1607060:8527277"
+    implementation "curse.maven:mekanism-addon-library-1607060:8744214"
     implementation "curse.maven:mekanism-water-generator-rebuild-1396471:8492800"
 
     implementation "curse.maven:mekanism-elements-1103224:8531162"
@@ -137,7 +137,7 @@ dependencies {
     implementation "curse.maven:jei-238222:7391682"
 
     //Mekanism:Utilities itself & Other Mekanism Addons
-    implementation "curse.maven:mekanism-utilities-1547038:8629535"
+    implementation "curse.maven:mekanism-utilities-1547038:8768467"
     implementation "curse.maven:mekanism-extras-1026040:7921191"
     implementation "curse.maven:evolved-mekanism-1230085:7599592"
     implementation "curse.maven:iglee-library-541199:7000755"

@@ -2,7 +2,6 @@ package com.takenokoshi.mekin.registries;
 
 import com.takenokoshi.mekin.core.MekInConstants;
 
-import mekanism.common.Mekanism;
 import mekanism.common.registration.impl.ChemicalDeferredRegister;
 import mekanism.common.registration.impl.DeferredChemical;
 import net.minecraft.client.renderer.texture.MissingTextureAtlasSprite;
@@ -17,11 +16,6 @@ public class MekInChemicals {
     public static final DeferredChemical<?> POTASSIUM_HYPOCHLORITE = CHEMICALS
             .register("potassium_hypochlorite", 0xFFA8E57A);
     public static final DeferredChemical<?> POTASSIUM_CHLORATE = CHEMICALS.register("potassium_chlorate", 0xFFC1F4D6);
-
-    public static final DeferredChemical<?> CLEAN_OVERLOAD_SLURRY = CHEMICALS
-            .register("clean_overload_slurry", Mekanism.rl("slurry/clean"), 0xFFFFA8FD);
-    public static final DeferredChemical<?> DIRTY_OVERLOAD_SLURRY = CHEMICALS
-            .register("dirty_overload_slurry", Mekanism.rl("slurry/dirty"), 0xFFFFA8FD);
 
     public static final DeferredChemical<?> TITANIUM = CHEMICALS.register("titanium", 0xFF4C445A);
     public static final DeferredChemical<?> SILVER = CHEMICALS.register("silver", 0xFFE5E5E5);

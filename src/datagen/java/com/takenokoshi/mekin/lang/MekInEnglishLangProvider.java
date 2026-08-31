@@ -4,12 +4,14 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
 
+import com.takenokoshi.mekaddonlib.registration.MachineRegistryObject;
 import com.takenokoshi.mekin.core.MekInConstants;
 import com.takenokoshi.mekin.registries.MekInx20Machines;
 import com.takenokoshi.mekin.registries.MekMMRegistryModule;
 import com.takenokoshi.mekin.registries.MekInBlocks;
 import com.takenokoshi.mekin.registries.MekInChemicals;
 import com.takenokoshi.mekin.registries.MekInFluids;
+import com.takenokoshi.mekin.registries.MekInGen7Machines;
 import com.takenokoshi.mekin.registries.MekInItems;
 import com.takenokoshi.mekin.registries.MekInMachines;
 import mekanism.api.text.IHasTranslationKey;
@@ -37,21 +39,10 @@ public class MekInEnglishLangProvider extends LanguageProvider {
         MekInFluids.FLUIDS.getFluidEntries().forEach(holder -> {
             add("fluid.mekanism_incomparable." + holder.getId().getPath(), format(holder.getId().getPath()));
         });
-        MekInMachines.MACHINES.getMachines().forEach(machine -> {
-            add(machine.getBlock().get(), format(machine.getBlock().getId().getPath()));
-            add("container.mekanism_incomparable." + machine.getBlock().getId().getPath(),
-                    format(machine.getBlock().getId().getPath()));
-        });
-        MekInx20Machines.MACHINES.getMachines().forEach(machine -> {
-            add(machine.getBlock().get(), format(machine.getBlock().getId().getPath()));
-            add("container.mekanism_incomparable." + machine.getBlock().getId().getPath(),
-                    format(machine.getBlock().getId().getPath()));
-        });
-        MekMMRegistryModule.MACHINES.getMachines().forEach(machine -> {
-            add(machine.getBlock().get(), format(machine.getBlock().getId().getPath()));
-            add("container.mekanism_incomparable." + machine.getBlock().getId().getPath(),
-                    format(machine.getBlock().getId().getPath()));
-        });
+        MekInMachines.MACHINES.getMachines().forEach(this::addMachine);
+        MekInx20Machines.MACHINES.getMachines().forEach(this::addMachine);
+        MekInGen7Machines.MACHINES.getMachines().forEach(this::addMachine);
+        MekMMRegistryModule.MACHINES.getMachines().forEach(this::addMachine);
 
         add("creative_tab.mekanism_incomparable.materials",
                 "Mekanism: Incomparable  Materials");
@@ -68,8 +59,6 @@ public class MekInEnglishLangProvider extends LanguageProvider {
         add("dimension.minecraft.the_end", "The End");
         List.of(new DeferredChemical[] {
                 MekInChemicals.NULL,
-                MekInChemicals.CLEAN_OVERLOAD_SLURRY,
-                MekInChemicals.DIRTY_OVERLOAD_SLURRY,
                 MekInChemicals.AMETHYST_PLASMA,
                 MekInChemicals.COAL_PLASMA,
                 MekInChemicals.COPPER_PLASMA,
@@ -126,6 +115,12 @@ public class MekInEnglishLangProvider extends LanguageProvider {
 
     private void addLang(IHasTranslationKey langEntry, String translation) {
         add(langEntry.getTranslationKey(), translation);
+    }
+
+    private void addMachine(MachineRegistryObject<?, ?, ?, ?> registryObject) {
+        add(registryObject.getBlock().get(), format(registryObject.getBlock().getId().getPath()));
+        add("container.mekanism_incomparable." + registryObject.getBlock().getId().getPath(),
+                format(registryObject.getBlock().getId().getPath()));
     }
 
 }

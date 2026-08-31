@@ -1,18 +1,15 @@
 package com.takenokoshi.mekin.registries;
 
-import com.jerry.mekextras.api.ExtraUpgrade;
 import com.takenokoshi.mekaddonlib.registration.GuiSizedMachineRegistryObject;
 import com.takenokoshi.mekaddonlib.registration.MachineDeferredRegister;
 import com.takenokoshi.mekaddonlib.registration.SimpleMachineRegistryObject;
 import com.takenokoshi.mekin.blockentity.abs.BEAbstractAET;
-import com.takenokoshi.mekin.blockentity.abs.BEAbstractChemicalCrystallizer;
-import com.takenokoshi.mekin.blockentity.abs.BEAbstractChemicalInfuser;
-import com.takenokoshi.mekin.blockentity.abs.BEAbstractChemicalWasher;
-import com.takenokoshi.mekin.blockentity.abs.BEAbstractElectrolyticSeparator;
-import com.takenokoshi.mekin.blockentity.abs.BEAbstractItemStackChemicalToItemStackMachine;
-import com.takenokoshi.mekin.blockentity.abs.BEAbstractItemStackToItemStackMachine;
-import com.takenokoshi.mekin.blockentity.abs.BEAbstractPrecisionSawmill;
-import com.takenokoshi.mekin.blockentity.abs.BEAbstractRotaryCondensentrator;
+import com.takenokoshi.mekin.blockentity.abs.BEMekInChemicalInfuser;
+import com.takenokoshi.mekin.blockentity.abs.BEMekInChemicalWasher;
+import com.takenokoshi.mekin.blockentity.abs.BEMekInElectrolyticSeparator;
+import com.takenokoshi.mekin.blockentity.abs.BEMekInItemStackChemicalToItemStackProgressMachine;
+import com.takenokoshi.mekin.blockentity.abs.BEMekInItemStackToItemStackProgressMachine;
+import com.takenokoshi.mekin.blockentity.abs.BEMekInRotaryCondensentrator;
 import com.takenokoshi.mekin.blockentity.x20machine.*;
 import com.takenokoshi.mekin.core.MekInConstants;
 import com.takenokoshi.mekin.core.MekInMathUtils;
@@ -47,7 +44,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEEnhancedChemicalInfuser> ENHANCED_CHEMICAL_INFUSER = MACHINES
             .registerSimple("enhanced_chemical_infuser",
                     AttachedSideConfig.CHEMICAL_INFUSING,
-                    BEAbstractChemicalInfuser.getContainerAdder(4_000_000L)::accept,
+                    BEMekInChemicalInfuser.getContainerAdder(4_000_000L)::accept,
                     BEEnhancedChemicalInfuser::new,
                     BEEnhancedChemicalInfuser.class,
                     MekanismLang.DESCRIPTION_CHEMICAL_INFUSER,
@@ -63,7 +60,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEEnhancedCrusher> ENHANCED_CRUSHER = MACHINES
             .registerSimple("enhanced_crusher",
                     AttachedSideConfig.ELECTRIC_MACHINE,
-                    BEAbstractItemStackToItemStackMachine::addContainersToItem,
+                    BEMekInItemStackToItemStackProgressMachine::addContainersToItem,
                     BEEnhancedCrusher::new,
                     BEEnhancedCrusher.class,
                     MekanismLang.DESCRIPTION_CRUSHER,
@@ -74,7 +71,7 @@ public class MekInx20Machines {
                             .withSound(MekanismSounds.CRUSHER)
                             .withSupportedUpgrades(Upgrade.ENERGY, Upgrade.SPEED, Upgrade.MUFFLING));
 
-    public static final SimpleMachineRegistryObject<BEEnhancedEnergizedSmelter> ENHANCED_ENERIZED_SMELTER = MACHINES
+    public static final SimpleMachineRegistryObject<BEEnhancedEnergizedSmelter> ENHANCED_ENERGIZED_SMELTER = MACHINES
             .registerSimple("enhanced_energized_smelter",
                     AttachedSideConfig.CHEMICAL_OUT_MACHINE,
                     BEAbstractEnergizedSmelter::addContainersToItem,
@@ -92,7 +89,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEEnhancedEnrichmentChamber> ENHANCED_ENRICHMENT_CHAMBER = MACHINES
             .registerSimple("enhanced_enrichment_chamber",
                     AttachedSideConfig.ELECTRIC_MACHINE,
-                    BEAbstractItemStackToItemStackMachine::addContainersToItem,
+                    BEMekInItemStackToItemStackProgressMachine::addContainersToItem,
                     BEEnhancedEnrichmentChamber::new,
                     BEEnhancedEnrichmentChamber.class,
                     MekanismLang.DESCRIPTION_ENRICHMENT_CHAMBER,
@@ -106,7 +103,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEEnhancedPrecisionSawmill> ENHANCED_PRECISION_SAWMILL = MACHINES
             .registerSimple("enhanced_precision_sawmill",
                     AttachedSideConfig.ELECTRIC_MACHINE,
-                    BEAbstractPrecisionSawmill::addContainersToItem,
+                    BEEnhancedPrecisionSawmill::addContainersToItem,
                     BEEnhancedPrecisionSawmill::new,
                     BEEnhancedPrecisionSawmill.class,
                     MekanismLang.DESCRIPTION_PRECISION_SAWMILL,
@@ -120,7 +117,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEEnhancedRotaryCondensentrator> ENHANCED_ROTARY_CONDENSENTRATOR = MACHINES
             .registerSimple("enhanced_rotary_condensentrator",
                     AttachedSideConfig.ROTARY,
-                    BEAbstractRotaryCondensentrator.getContainerAdder(200_000L, 200_000)::accept,
+                    BEMekInRotaryCondensentrator.getContainerAdder(200_000L, 200_000)::accept,
                     BEEnhancedRotaryCondensentrator::new,
                     BEEnhancedRotaryCondensentrator.class,
                     MekanismLang.DESCRIPTION_ROTARY_CONDENSENTRATOR,
@@ -149,7 +146,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEPotentElectrolyticSeparator> POTENT_ELECTROLYTIC_SEPARATOR = MACHINES
             .registerSimple("potent_electrolytic_separator",
                     AttachedSideConfig.SEPARATOR,
-                    BEAbstractElectrolyticSeparator.getContainerAdder(480_000, 480_000L)::accept,
+                    BEMekInElectrolyticSeparator.getContainerAdder(480_000, 480_000L)::accept,
                     BEPotentElectrolyticSeparator::new,
                     BEPotentElectrolyticSeparator.class,
                     MekanismLang.DESCRIPTION_ELECTROLYTIC_SEPARATOR,
@@ -191,7 +188,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEPotentOsmiumCompressor> POTENT_OSMIUM_COMPRESSOR = MACHINES
             .registerSimple("potent_osmium_compressor",
                     AttachedSideConfig.ADVANCED_MACHINE_INPUT_ONLY,
-                    BEAbstractItemStackChemicalToItemStackMachine.getContainerAdder(40000L)::accept,
+                    BEMekInItemStackChemicalToItemStackProgressMachine.getContainerAdder(40000L)::accept,
                     BEPotentOsmiumCompressor::new,
                     BEPotentOsmiumCompressor.class,
                     MekanismLang.DESCRIPTION_OSMIUM_COMPRESSOR,
@@ -205,7 +202,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEPotentPaintingMachine> POTENT_PAINTING_MACHINE = MACHINES
             .registerSimple("potent_painting_machine",
                     AttachedSideConfig.ADVANCED_MACHINE_INPUT_ONLY,
-                    BEAbstractItemStackChemicalToItemStackMachine.getContainerAdder(3000000L)::accept,
+                    BEMekInItemStackChemicalToItemStackProgressMachine.getContainerAdder(3000000L)::accept,
                     BEPotentPaintingMachine::new,
                     BEPotentPaintingMachine.class,
                     MekanismLang.DESCRIPTION_PAINTING_MACHINE,
@@ -219,7 +216,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEPotentPurificationChamber> POTENT_PURIFICATION_CHAMBER = MACHINES
             .registerSimple("potent_purification_chamber",
                     AttachedSideConfig.ADVANCED_MACHINE_INPUT_ONLY,
-                    BEAbstractItemStackChemicalToItemStackMachine.getContainerAdder(40000L)::accept,
+                    BEMekInItemStackChemicalToItemStackProgressMachine.getContainerAdder(40000L)::accept,
                     BEPotentPurificationChamber::new,
                     BEPotentPurificationChamber.class,
                     MekanismLang.DESCRIPTION_PURIFICATION_CHAMBER,
@@ -274,7 +271,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEPrimeChemicalInjectionChamber> PRIME_CHEMICAL_INJECTION_CHAMBER = MACHINES
             .registerSimple("prime_chemical_injection_chamber",
                     AttachedSideConfig.ADVANCED_MACHINE_INPUT_ONLY,
-                    BEAbstractItemStackChemicalToItemStackMachine.getContainerAdder(40000L)::accept,
+                    BEMekInItemStackChemicalToItemStackProgressMachine.getContainerAdder(40000L)::accept,
                     BEPrimeChemicalInjectionChamber::new,
                     BEPrimeChemicalInjectionChamber.class,
                     MekanismLang.DESCRIPTION_CHEMICAL_INJECTION_CHAMBER,
@@ -302,7 +299,7 @@ public class MekInx20Machines {
                             .withSound(GeneratorsSounds.FISSION_REACTOR)
                             .withSupportedUpgrades(Upgrade.MUFFLING));
 
-    public static final GuiSizedMachineRegistryObject<BEPrimeSmallDigitalReactionChamber> PRIME_SMALL_DIGITAL_REACTION_CAHMBER = MACHINES
+    public static final GuiSizedMachineRegistryObject<BEPrimeSmallDigitalReactionChamber> PRIME_SMALL_DIGITAL_REACTION_CHAMBER = MACHINES
             .registerGuiSized("prime_small_digital_reaction_chamber",
                     IItemStackListFluidChemicalToItemFluidChemicalRecipeMachine.SIDE_CONFIG,
                     IItemStackListFluidChemicalToItemFluidChemicalRecipeMachine::addContainersToItem,
@@ -321,7 +318,7 @@ public class MekInx20Machines {
     public static final SimpleMachineRegistryObject<BEApexChemicalCrystallizer> APEX_CHEMICAL_CRYSTALLIZER = MACHINES
             .registerSimple("apex_chemical_crystallizer",
                     AttachedSideConfig.CRYSTALLIZER,
-                    BEAbstractChemicalCrystallizer.getContainerAdder(4_000_000L)::accept,
+                    BEApexChemicalCrystallizer.getContainerAdder(4_000_000L)::accept,
                     BEApexChemicalCrystallizer::new,
                     BEApexChemicalCrystallizer.class,
                     MekanismLang.DESCRIPTION_CHEMICAL_CRYSTALLIZER,
@@ -332,8 +329,7 @@ public class MekInx20Machines {
                             .withSideConfig(TransmissionType.ITEM, TransmissionType.CHEMICAL,
                                     TransmissionType.ENERGY)
                             .withSound(MekanismSounds.CHEMICAL_WASHER)
-                            .withSupportedUpgrades(Upgrade.ENERGY, Upgrade.SPEED, Upgrade.MUFFLING,
-                                    ExtraUpgrade.STACK));
+                            .withSupportedUpgrades(Upgrade.ENERGY, Upgrade.SPEED, Upgrade.MUFFLING));
 
     public static final SimpleMachineRegistryObject<BEApexChemicalDissolutionChamber> APEX_CHEMICAL_DISSOLUTION_CHAMBER = MACHINES
             .registerSimple("apex_chemical_dissolution_chamber",
@@ -350,13 +346,12 @@ public class MekInx20Machines {
                             .withSideConfig(TransmissionType.ITEM, TransmissionType.CHEMICAL,
                                     TransmissionType.ENERGY)
                             .withSound(MekanismSounds.CHEMICAL_DISSOLUTION_CHAMBER)
-                            .withSupportedUpgrades(Upgrade.ENERGY, Upgrade.SPEED, Upgrade.MUFFLING, Upgrade.CHEMICAL,
-                                    ExtraUpgrade.STACK));
+                            .withSupportedUpgrades(Upgrade.ENERGY, Upgrade.SPEED, Upgrade.MUFFLING, Upgrade.CHEMICAL));
 
     public static final SimpleMachineRegistryObject<BEApexChemicalWasher> APEX_CHEMICAL_WASHER = MACHINES
             .registerSimple("apex_chemical_washer",
                     AttachedSideConfig.WASHER,
-                    BEAbstractChemicalWasher.getContainerAdder(4_000_000L, 400_000)::accept,
+                    BEMekInChemicalWasher.getContainerAdder(4_000_000L, 400_000)::accept,
                     BEApexChemicalWasher::new,
                     BEApexChemicalWasher.class,
                     MekanismLang.DESCRIPTION_CHEMICAL_WASHER,
@@ -367,8 +362,7 @@ public class MekInx20Machines {
                             .withSideConfig(TransmissionType.ITEM, TransmissionType.FLUID, TransmissionType.CHEMICAL,
                                     TransmissionType.ENERGY)
                             .withSound(MekanismSounds.CHEMICAL_WASHER)
-                            .withSupportedUpgrades(Upgrade.ENERGY, Upgrade.SPEED, Upgrade.MUFFLING,
-                                    ExtraUpgrade.STACK));
+                            .withSupportedUpgrades(Upgrade.ENERGY, Upgrade.SPEED, Upgrade.MUFFLING));
 
     public static final SimpleMachineRegistryObject<BEApexLCNS> APEX_LAZER_COMPRESS_NUCLEO_SYNTHESIZER = MACHINES
             .registerSimple("apex_lazer_compress_nucleo_synthesizer",
@@ -384,8 +378,7 @@ public class MekInx20Machines {
                                     MekInMathUtils.multiplyClamped(MekanismConfig.storage.antiprotonicNucleosynthesizer,
                                             40))
                             .withSound(MekanismSounds.ANTIPROTONIC_NUCLEOSYNTHESIZER)
-                            .withSupportedUpgrades(Upgrade.SPEED, Upgrade.ENERGY, Upgrade.MUFFLING,
-                                    ExtraUpgrade.STACK));
+                            .withSupportedUpgrades(Upgrade.SPEED, Upgrade.ENERGY, Upgrade.MUFFLING));
 
     public static final SimpleMachineRegistryObject<BEApexSPS> APEX_SUPERCRITICAL_PHASE_SHIFTER = MACHINES
             .registerSimple("apex_supercritical_phase_shifter",
