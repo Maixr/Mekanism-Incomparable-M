@@ -167,8 +167,12 @@ public abstract class BEAbstractChemicalLeachingChamber
         builder.addTank(inputChemicalTank = BasicChemicalTank.createModern(
                 initChemicalTankCapacity(),
                 (stack, type) -> type != AutomationType.EXTERNAL,
-                (stack, type) -> type != AutomationType.EXTERNAL
-                        && containsRecipeCAB(itemInputHandler.getInput(), fluidInputHandler.getInput(), stack),
+                // 只看「这个化学品在任何 leaching 配方里有没有用」，既不看 automationType，
+                // 也不要求物品/流体已经就位（2026-11-29 决定：放宽为异步投料，允许物流三条线各自到达）。
+                // 原写法有两处收紧，都已改掉：
+                //   1) "&& type != AutomationType.EXTERNAL"  -> 管道/储罐/AE2 一律被拒（bug）
+                //   2) "containsRecipeCAB(item, fluid, stack)" -> 物品或流体迟到就拒绝化学品
+                (stack, type) -> containsRecipeC(stack),
                 this::containsRecipeC,
                 ChemicalAttributeValidator.ALWAYS_ALLOW,
                 recipeCacheListener));

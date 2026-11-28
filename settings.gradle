@@ -1,9 +1,20 @@
 pluginManagement {
     repositories {
+        // 这台机器连不上 maven.neoforged.net（连接被重置），而 Gradle 一旦在某个仓库遇到
+        // 网络错误就会直接让整个解析失败（不会自动跳到下一个仓库）。
+        // 所以可用时，本地离线 maven 镜像必须排在第一位。
+        def localMirror = new File(settingsDir, "_maven")
+        if (localMirror.isDirectory()) {
+            maven {
+                name = "LocalMirror"
+                url = localMirror.getCanonicalFile().toURI()
+            }
+        }
         gradlePluginPortal()
+        mavenCentral()
     }
 }
 
-plugins {
-    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
-}
+// 注意：这里刻意不使用 foojay-resolver-convention。
+// 本机已安装 JDK 21，toolchain 能被自动探测到；少一个插件解析点就少一处离线构建的失败面。
+rootProject.name = 'Mekanism-Incomparable'

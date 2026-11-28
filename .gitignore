@@ -32,6 +32,12 @@ bin/
 ### Mac OS ###
 .DS_Store
 
+### 本机离线构建产物 ###
+_maven/
+_ref/
+build_out.txt
+*.log
+
 ### Minecraft Modding ###
 run/
 !**/src/**/run/

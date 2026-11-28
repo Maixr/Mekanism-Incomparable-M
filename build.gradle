@@ -1,9 +1,8 @@
 plugins {
     id 'java-library'
     id 'maven-publish'
-    id 'net.neoforged.moddev' version '2.0.143'
+    id 'net.neoforged.moddev' version '2.0.146'
     id 'idea'
-    id 'org.jetbrains.kotlin.jvm'  version '2.0.21'
 }
 
 tasks.named('wrapper', Wrapper).configure {
@@ -35,13 +34,42 @@ sourceSets.main.resources {
 }
 
 repositories {
+    // 本地离线镜像（存在时）必须排第一：NeoForge / NeoForm / ModDevGradle 的构件都从这里取。
+    // 有镜像的机器上本机连不上 maven.neoforged.net，网络错误会让整个依赖解析直接失败。
+    if (file("_maven").isDirectory()) {
+        maven {
+            name = "LocalMirror"
+            url = project.file("_maven")
+        }
+    }
+
     mavenLocal()
 
+    mavenCentral()
     maven {
+        name = "MinecraftLibraries"
+        url = "https://libraries.minecraft.net/"
+    }
+    maven {
+        name = "FabricMC"
+        url = "https://maven.fabricmc.net/"
+    }
+
+    // 模组依赖：CursForge 的 curse.maven 坐标
+    maven {
+        name = "Cursemaven"
         url = "https://cursemaven.com"
         content {
             includeGroup "curse.maven"
         }
+    }
+}
+
+// 有离线镜像时，把本机不可达的 neoforged.net 仓库彻底摘掉（插件会自动挂回去），
+// 保证依赖解析全程不需要它。
+if (file("_maven").isDirectory()) {
+    repositories.removeAll {
+        it instanceof MavenArtifactRepository && it.url.toString().contains("neoforged.net")
     }
 }
 
