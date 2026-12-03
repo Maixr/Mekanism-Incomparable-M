@@ -6,7 +6,7 @@ import com.takenokoshi.mekaddonlib.registration.MachineDeferredRegister;
 import com.takenokoshi.mekaddonlib.registration.SimpleMachineRegistryObject;
 import com.takenokoshi.mekin.blockentity.abs.BEMekInItemStackToItemStackProgressMachine;
 import com.takenokoshi.mekin.blockentity.gen7.BEGen7Recycler;
-import com.takenokoshi.mekin.blockentity.x20machine.BEPotentRecycler;
+import com.takenokoshi.mekin.blockentity.tiered.BEPotentRecycler;
 import com.takenokoshi.mekin.core.MekInConstants;
 import com.takenokoshi.mekin.core.MekInMathUtils;
 

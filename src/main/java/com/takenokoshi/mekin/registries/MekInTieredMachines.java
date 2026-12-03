@@ -10,7 +10,7 @@ import com.takenokoshi.mekin.blockentity.abs.BEMekInElectrolyticSeparator;
 import com.takenokoshi.mekin.blockentity.abs.BEMekInItemStackChemicalToItemStackProgressMachine;
 import com.takenokoshi.mekin.blockentity.abs.BEMekInItemStackToItemStackProgressMachine;
 import com.takenokoshi.mekin.blockentity.abs.BEMekInRotaryCondensentrator;
-import com.takenokoshi.mekin.blockentity.x20machine.*;
+import com.takenokoshi.mekin.blockentity.tiered.*;
 import com.takenokoshi.mekin.core.MekInConstants;
 import com.takenokoshi.mekin.core.MekInMathUtils;
 import com.takenokoshi.mekut.blockentity.abs.BEAbstractCompactBoiler;
@@ -37,7 +37,7 @@ import mekanism.common.registries.MekanismSounds;
 import mekanism.common.util.ChemicalUtil;
 import mekanism.generators.common.registries.GeneratorsSounds;
 
-public class MekInx20Machines {
+public class MekInTieredMachines {
 
     public static final MachineDeferredRegister MACHINES = new MachineDeferredRegister(MekInConstants.MODID);
 

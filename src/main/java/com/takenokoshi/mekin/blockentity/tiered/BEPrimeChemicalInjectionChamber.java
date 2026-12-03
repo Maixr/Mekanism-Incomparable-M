@@ -1,4 +1,4 @@
-package com.takenokoshi.mekin.blockentity.x20machine;
+package com.takenokoshi.mekin.blockentity.tiered;
 
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -16,20 +16,20 @@ import net.minecraft.core.Holder;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class BEPotentPaintingMachine extends BEMekInItemStackChemicalToItemStackProgressMachine {
+public class BEPrimeChemicalInjectionChamber extends BEMekInItemStackChemicalToItemStackProgressMachine {
 
-    public BEPotentPaintingMachine(Holder<Block> blockProvider, BlockPos pos, BlockState state) {
+    public BEPrimeChemicalInjectionChamber(Holder<Block> blockProvider, BlockPos pos, BlockState state) {
         super(blockProvider, pos, state, 200, 20);
     }
 
     @Override
     public @NotNull IMekanismRecipeTypeProvider<?, ItemStackChemicalToItemStackRecipe, ItemChemical<ItemStackChemicalToItemStackRecipe>> getRecipeType() {
-        return MekanismRecipeType.PAINTING;
+        return MekanismRecipeType.INJECTING;
     }
 
     @Override
     protected long initChemicalTankCapacity() {
-        return 3_000_000L;
+        return 40_000L;
     }
 
     @Override
@@ -39,47 +39,7 @@ public class BEPotentPaintingMachine extends BEMekInItemStackChemicalToItemStack
 
     @Override
     public @Nullable IRecipeViewerRecipeType<ItemStackChemicalToItemStackRecipe> recipeViewerType() {
-        return RecipeViewerRecipeType.PAINTING;
-    }
-
-    @Override
-    protected int initChemicalSlotX() {
-        return 6;
-    }
-
-    @Override
-    protected int initChemicalSlotY() {
-        return 56;
-    }
-
-    @Override
-    protected int initInputSlotX() {
-        return 45;
-    }
-
-    @Override
-    protected int initInputSlotY() {
-        return 35;
-    }
-
-    @Override
-    protected int initOutputSlotX() {
-        return 116;
-    }
-
-    @Override
-    protected int initOutputSlotY() {
-        return 35;
-    }
-
-    @Override
-    protected int initEnergySlotX() {
-        return 144;
-    }
-
-    @Override
-    protected int initEnergySlotY() {
-        return 35;
+        return RecipeViewerRecipeType.INJECTING;
     }
 
 }

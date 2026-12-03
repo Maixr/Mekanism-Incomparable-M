@@ -1,15 +1,15 @@
-package com.takenokoshi.mekin.blockentity.x20machine;
+package com.takenokoshi.mekin.blockentity.tiered;
 
-import com.takenokoshi.mekut.blockentity.abs.BEAbstractSmallDigitalReactionChamber;
+import com.takenokoshi.mekut.blockentity.abs.BEAbstractSmallDigitalAssembler;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class BEPrimeSmallDigitalReactionChamber extends BEAbstractSmallDigitalReactionChamber {
+public class BEPotentSmallDigitalAssembler extends BEAbstractSmallDigitalAssembler {
 
-    public BEPrimeSmallDigitalReactionChamber(Holder<Block> blockProvider, BlockPos pos, BlockState state) {
+    public BEPotentSmallDigitalAssembler(Holder<Block> blockProvider, BlockPos pos, BlockState state) {
         super(blockProvider, pos, state, 40);
     }
 
@@ -27,5 +27,5 @@ public class BEPrimeSmallDigitalReactionChamber extends BEAbstractSmallDigitalRe
     protected int initItemSlotCapacity() {
         return 262_144;
     }
-    
+
 }

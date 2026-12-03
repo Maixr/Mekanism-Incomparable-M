@@ -1,4 +1,4 @@
-package com.takenokoshi.mekin.blockentity.x20machine;
+package com.takenokoshi.mekin.blockentity.tiered;
 
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -16,15 +16,15 @@ import net.minecraft.core.Holder;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class BEPrimeChemicalInjectionChamber extends BEMekInItemStackChemicalToItemStackProgressMachine {
+public class BEPotentOsmiumCompressor extends BEMekInItemStackChemicalToItemStackProgressMachine {
 
-    public BEPrimeChemicalInjectionChamber(Holder<Block> blockProvider, BlockPos pos, BlockState state) {
+    public BEPotentOsmiumCompressor(Holder<Block> blockProvider, BlockPos pos, BlockState state) {
         super(blockProvider, pos, state, 200, 20);
     }
 
     @Override
     public @NotNull IMekanismRecipeTypeProvider<?, ItemStackChemicalToItemStackRecipe, ItemChemical<ItemStackChemicalToItemStackRecipe>> getRecipeType() {
-        return MekanismRecipeType.INJECTING;
+        return MekanismRecipeType.COMPRESSING;
     }
 
     @Override
@@ -39,7 +39,7 @@ public class BEPrimeChemicalInjectionChamber extends BEMekInItemStackChemicalToI
 
     @Override
     public @Nullable IRecipeViewerRecipeType<ItemStackChemicalToItemStackRecipe> recipeViewerType() {
-        return RecipeViewerRecipeType.INJECTING;
+        return RecipeViewerRecipeType.COMPRESSING;
     }
 
 }

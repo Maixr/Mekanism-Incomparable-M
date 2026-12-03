@@ -5,7 +5,7 @@ import java.util.concurrent.CompletableFuture;
 import org.jetbrains.annotations.Nullable;
 
 import com.takenokoshi.mekin.core.MekInConstants;
-import com.takenokoshi.mekin.registries.MekInx20Machines;
+import com.takenokoshi.mekin.registries.MekInTieredMachines;
 import com.takenokoshi.mekin.registries.MekInBlocks;
 import com.takenokoshi.mekin.registries.MekInMachines;
 import net.minecraft.core.HolderLookup.Provider;
@@ -28,7 +28,7 @@ public class MekInBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(MekInMachines.MACHINES.blockRegister.getPrimaryEntries().stream().map(DeferredHolder::get)
                         .toArray(Block[]::new))
-                .add(MekInx20Machines.MACHINES.blockRegister.getPrimaryEntries().stream().map(DeferredHolder::get)
+                .add(MekInTieredMachines.MACHINES.blockRegister.getPrimaryEntries().stream().map(DeferredHolder::get)
                         .toArray(Block[]::new))
                 .add(MekInBlocks.BLOCKS.getPrimaryEntries().stream().map(DeferredHolder::get)
                         .toArray(Block[]::new));

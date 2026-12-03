@@ -1,4 +1,4 @@
-package com.takenokoshi.mekin.blockentity.x20machine;
+package com.takenokoshi.mekin.blockentity.tiered;
 
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;

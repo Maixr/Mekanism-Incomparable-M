@@ -8,7 +8,7 @@ import com.takenokoshi.mekin.registries.MekInBlocks;
 import com.takenokoshi.mekin.registries.MekInItems;
 import com.takenokoshi.mekin.registries.MekMMRegistryModule;
 import com.takenokoshi.mekin.registries.MekInMachines;
-import com.takenokoshi.mekin.registries.MekInx20Machines;
+import com.takenokoshi.mekin.registries.MekInTieredMachines;
 import com.takenokoshi.mekut.recipe.builder.ItemStackListFluidChemicalToItemRecipeBuilder;
 import com.takenokoshi.mekut.registries.MekUtChemicals;
 import com.takenokoshi.mekut.registries.MekUtItems;
@@ -180,65 +180,65 @@ public class SDARecipes {
         ENHANCED_MACHINES = List.of(new MachineData[] {
                 new MachineData(
                         MekanismBlocks.CHEMICAL_INFUSER,
-                        MekInx20Machines.ENHANCED_CHEMICAL_INFUSER,
+                        MekInTieredMachines.ENHANCED_CHEMICAL_INFUSER,
                         "chemical_infuser"),
                 new MachineData(
                         MekanismBlocks.CRUSHER,
-                        MekInx20Machines.ENHANCED_CRUSHER,
+                        MekInTieredMachines.ENHANCED_CRUSHER,
                         "crusher"),
                 new MachineData(
                         MekUtMachines.TWEAKED_ENERGIZED_SMELTER,
-                        MekInx20Machines.ENHANCED_ENERGIZED_SMELTER,
+                        MekInTieredMachines.ENHANCED_ENERGIZED_SMELTER,
                         "energized_smelter"),
                 new MachineData(
                         MekanismBlocks.ENRICHMENT_CHAMBER,
-                        MekInx20Machines.ENHANCED_ENRICHMENT_CHAMBER,
+                        MekInTieredMachines.ENHANCED_ENRICHMENT_CHAMBER,
                         "enrichment_chamber"),
                 new MachineData(
                         MekanismBlocks.PRECISION_SAWMILL,
-                        MekInx20Machines.ENHANCED_PRECISION_SAWMILL,
+                        MekInTieredMachines.ENHANCED_PRECISION_SAWMILL,
                         "precision_sawmill"),
                 new MachineData(
                         MekanismBlocks.ROTARY_CONDENSENTRATOR,
-                        MekInx20Machines.ENHANCED_ROTARY_CONDENSENTRATOR,
+                        MekInTieredMachines.ENHANCED_ROTARY_CONDENSENTRATOR,
                         "rotary_condensentrator"),
         });
         POTENT_MACHINES = List.of(new MachineData[] {
                 new MachineData(
                         MekUtMachines.COMPACT_BOILER,
-                        MekInx20Machines.POTENT_BOILER,
+                        MekInTieredMachines.POTENT_BOILER,
                         "boiler"),
                 new MachineData(
                         MekanismBlocks.ELECTROLYTIC_SEPARATOR,
-                        MekInx20Machines.POTENT_ELECTROLYTIC_SEPARATOR,
+                        MekInTieredMachines.POTENT_ELECTROLYTIC_SEPARATOR,
                         "electrolytic_separator"),
                 new MachineData(
                         MekUtMachines.ICE_MAKER,
-                        MekInx20Machines.POTENT_ICE_MAKER,
+                        MekInTieredMachines.POTENT_ICE_MAKER,
                         "ice_maker"),
                 new MachineData(
                         MekUtMachines.COMPACT_INDUSTRIAL_TURBINE,
-                        MekInx20Machines.POTENT_INDUSTRIAL_TURBINE,
+                        MekInTieredMachines.POTENT_INDUSTRIAL_TURBINE,
                         "industrial_turbine"),
                 new MachineData(
                         MekanismBlocks.OSMIUM_COMPRESSOR,
-                        MekInx20Machines.POTENT_OSMIUM_COMPRESSOR,
+                        MekInTieredMachines.POTENT_OSMIUM_COMPRESSOR,
                         "osmium_compressor"),
                 new MachineData(
                         MekanismBlocks.PAINTING_MACHINE,
-                        MekInx20Machines.POTENT_PAINTING_MACHINE,
+                        MekInTieredMachines.POTENT_PAINTING_MACHINE,
                         "painting_machine"),
                 new MachineData(
                         MekanismBlocks.PURIFICATION_CHAMBER,
-                        MekInx20Machines.POTENT_PURIFICATION_CHAMBER,
+                        MekInTieredMachines.POTENT_PURIFICATION_CHAMBER,
                         "purification_chamber"),
                 new MachineData(
                         MekUtMachines.SMALL_DIGITAL_ASSEMBLER,
-                        MekInx20Machines.POTENT_SMALL_DIGITAL_ASSEMBLER,
+                        MekInTieredMachines.POTENT_SMALL_DIGITAL_ASSEMBLER,
                         "small_digital_assembler"),
                 new MachineData(
                         MekUtMachines.COMPACT_THERMAL_EVAPOLATION_PLANT,
-                        MekInx20Machines.POTENT_THERMAL_EVAPORATION_PLANT,
+                        MekInTieredMachines.POTENT_THERMAL_EVAPORATION_PLANT,
                         "thermal_evaporation_plant"),
                 new MachineData(
                         MoreMachineBlocks.RECYCLER,
@@ -249,41 +249,41 @@ public class SDARecipes {
         PRIME_MACHINES = List.of(new MachineData[] {
                 new MachineData(
                         MekUtMachines.CHEMICAL_CUTTER,
-                        MekInx20Machines.PRIME_CHEMICAL_CUTTER,
+                        MekInTieredMachines.PRIME_CHEMICAL_CUTTER,
                         "chemical_cutter"),
                 new MachineData(
                         MekanismBlocks.CHEMICAL_INJECTION_CHAMBER,
-                        MekInx20Machines.PRIME_CHEMICAL_INJECTION_CHAMBER,
+                        MekInTieredMachines.PRIME_CHEMICAL_INJECTION_CHAMBER,
                         "chemical_injection_chamber"),
                 new MachineData(
                         MekUtMachines.COMPACT_FISSION_REACTOR,
-                        MekInx20Machines.PRIME_FISSION_REACTOR,
+                        MekInTieredMachines.PRIME_FISSION_REACTOR,
                         "fission_reactor"),
                 new MachineData(
                         MekUtMachines.SMALL_DIGITAL_REACTION_CHAMBER,
-                        MekInx20Machines.PRIME_SMALL_DIGITAL_REACTION_CHAMBER,
+                        MekInTieredMachines.PRIME_SMALL_DIGITAL_REACTION_CHAMBER,
                         "small_digital_reaction_chamber"),
         });
         APEX_MACHINES = List.of(new MachineData[] {
                 new MachineData(
                         MekanismBlocks.CHEMICAL_CRYSTALLIZER,
-                        MekInx20Machines.APEX_CHEMICAL_CRYSTALLIZER,
+                        MekInTieredMachines.APEX_CHEMICAL_CRYSTALLIZER,
                         "chemical_crystallizer"),
                 new MachineData(
                         MekanismBlocks.CHEMICAL_DISSOLUTION_CHAMBER,
-                        MekInx20Machines.APEX_CHEMICAL_DISSOLUTION_CHAMBER,
+                        MekInTieredMachines.APEX_CHEMICAL_DISSOLUTION_CHAMBER,
                         "chemical_dissolution_chamber"),
                 new MachineData(
                         MekanismBlocks.CHEMICAL_WASHER,
-                        MekInx20Machines.APEX_CHEMICAL_WASHER,
+                        MekInTieredMachines.APEX_CHEMICAL_WASHER,
                         "chemical_washer"),
                 new MachineData(
                         MekUtMachines.LAZER_COMPRESS_NUCLEO_SYNTHESIZER,
-                        MekInx20Machines.APEX_LAZER_COMPRESS_NUCLEO_SYNTHESIZER,
+                        MekInTieredMachines.APEX_LAZER_COMPRESS_NUCLEO_SYNTHESIZER,
                         "lazer_compress_nucleo_synthesizer"),
                 new MachineData(
                         MekUtMachines.COMPACT_SUPERCRITICAL_PHASE_SHIFTER,
-                        MekInx20Machines.APEX_SUPERCRITICAL_PHASE_SHIFTER,
+                        MekInTieredMachines.APEX_SUPERCRITICAL_PHASE_SHIFTER,
                         "supercritical_phase_shifter"),
         });
     }

@@ -1,6 +1,6 @@
 package com.takenokoshi.mekin.core;
 
-import com.takenokoshi.mekin.blockentity.x20machine.BEPotentRecycler;
+import com.takenokoshi.mekin.blockentity.tiered.BEPotentRecycler;
 import com.takenokoshi.mekin.gui.machine.GuiMekInItemStackToItemStackMachine;
 import com.takenokoshi.mekin.registries.MekMMRegistryModule;
 import com.takenokoshi.mekin.registries.MekInScreens;

@@ -28,7 +28,7 @@ public class MekInCreativeTabs {
             builder -> builder.displayItems(
                     (displayParameters, output) -> {
                         CreativeTabDeferredRegister.addToDisplay(MekInMachines.MACHINES.blockRegister, output);
-                        CreativeTabDeferredRegister.addToDisplay(MekInx20Machines.MACHINES.blockRegister,
+                        CreativeTabDeferredRegister.addToDisplay(MekInTieredMachines.MACHINES.blockRegister,
                                 output);
                         CreativeTabDeferredRegister.addToDisplay(MekInGen7Machines.MACHINES.blockRegister,
                                 output);

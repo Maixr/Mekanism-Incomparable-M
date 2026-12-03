@@ -1,4 +1,4 @@
-package com.takenokoshi.mekin.blockentity.x20machine;
+package com.takenokoshi.mekin.blockentity.tiered;
 
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -16,15 +16,15 @@ import net.minecraft.core.Holder;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class BEEnhancedEnrichmentChamber extends BEMekInItemStackToItemStackProgressMachine {
+public class BEEnhancedCrusher extends BEMekInItemStackToItemStackProgressMachine {
 
-    public BEEnhancedEnrichmentChamber(Holder<Block> blockProvider, BlockPos pos, BlockState state) {
+    public BEEnhancedCrusher(Holder<Block> blockProvider, BlockPos pos, BlockState state) {
         super(blockProvider, pos, state, BASE_TICKS_REQUIRED, 20);
     }
 
     @Override
     public @NotNull IMekanismRecipeTypeProvider<?, ItemStackToItemStackRecipe, SingleItem<ItemStackToItemStackRecipe>> getRecipeType() {
-        return MekanismRecipeType.ENRICHING;
+        return MekanismRecipeType.CRUSHING;
     }
 
     @Override
@@ -34,7 +34,7 @@ public class BEEnhancedEnrichmentChamber extends BEMekInItemStackToItemStackProg
 
     @Override
     public @Nullable IRecipeViewerRecipeType<ItemStackToItemStackRecipe> recipeViewerType() {
-        return RecipeViewerRecipeType.ENRICHING;
+        return RecipeViewerRecipeType.CRUSHING;
     }
 
 }

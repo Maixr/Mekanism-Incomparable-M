@@ -8,7 +8,7 @@ import org.jetbrains.annotations.Nullable;
 
 import com.takenokoshi.mekaddonlib.blockentity.interfaces.IWarningSupporter;
 import com.takenokoshi.mekaddonlib.inventory.slot.LimitChangedOutputInventorySlot;
-import com.takenokoshi.mekin.blockentity.x20machine.BEEnhancedPrecisionSawmill;
+import com.takenokoshi.mekin.blockentity.tiered.BEEnhancedPrecisionSawmill;
 import com.takenokoshi.mekin.recipe.cached.AdvancedSawingCachedRecipe;
 import com.takenokoshi.mekut.blockentity.interfaces.IHasMachineEnergyContainer;
 import com.takenokoshi.mekut.blockentity.interfaces.IRecipeViewerTypeProvider;

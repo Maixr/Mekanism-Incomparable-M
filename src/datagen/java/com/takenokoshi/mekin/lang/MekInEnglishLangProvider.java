@@ -6,7 +6,7 @@ import java.util.stream.Collectors;
 
 import com.takenokoshi.mekaddonlib.registration.MachineRegistryObject;
 import com.takenokoshi.mekin.core.MekInConstants;
-import com.takenokoshi.mekin.registries.MekInx20Machines;
+import com.takenokoshi.mekin.registries.MekInTieredMachines;
 import com.takenokoshi.mekin.registries.MekMMRegistryModule;
 import com.takenokoshi.mekin.registries.MekInBlocks;
 import com.takenokoshi.mekin.registries.MekInChemicals;
@@ -40,7 +40,7 @@ public class MekInEnglishLangProvider extends LanguageProvider {
             add("fluid.mekanism_incomparable." + holder.getId().getPath(), format(holder.getId().getPath()));
         });
         MekInMachines.MACHINES.getMachines().forEach(this::addMachine);
-        MekInx20Machines.MACHINES.getMachines().forEach(this::addMachine);
+        MekInTieredMachines.MACHINES.getMachines().forEach(this::addMachine);
         MekInGen7Machines.MACHINES.getMachines().forEach(this::addMachine);
         MekMMRegistryModule.MACHINES.getMachines().forEach(this::addMachine);
 

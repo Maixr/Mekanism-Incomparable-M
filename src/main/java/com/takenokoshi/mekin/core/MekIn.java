@@ -4,7 +4,7 @@ import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
 import com.takenokoshi.mekin.config.MekInConfig;
-import com.takenokoshi.mekin.registries.MekInx20Machines;
+import com.takenokoshi.mekin.registries.MekInTieredMachines;
 import com.takenokoshi.mekin.registries.MekInBlocks;
 import com.takenokoshi.mekin.registries.MekInChemicals;
 import com.takenokoshi.mekin.registries.MekInCreativeTabs;
@@ -38,7 +38,7 @@ public class MekIn {
         MekInChemicals.CHEMICALS.register(modEventBus);
         MekInFluids.FLUIDS.register(modEventBus);
         MekInMachines.MACHINES.register(modEventBus);
-        MekInx20Machines.MACHINES.register(modEventBus);
+        MekInTieredMachines.MACHINES.register(modEventBus);
         MekInGen7Machines.MACHINES.register(modEventBus);
         MekInCreativeTabs.CREATIVE_TABS.register(modEventBus);
         MekInRecipeTypes.RECIPE_TYPES.register(modEventBus);

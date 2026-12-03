@@ -104,7 +104,7 @@ config="${mod_id}.mixins.json"
     ordering="NONE"
     side="BOTH"
 
-# MekanismGenerators 是 HARSH 依赖：MekInx20Machines / MekInGen7Machines 两个注册类
+# MekanismGenerators 是 HARSH 依赖：MekInTieredMachines / MekInGen7Machines 两个注册类
 # 在 mod 初始化阶段就引用 GeneratorsSounds，缺它两边机器注册直接炸。
 [[dependencies.${mod_id}]]
     modId="mekanismgenerators"

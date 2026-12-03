@@ -13,8 +13,8 @@ import com.takenokoshi.mekin.blockentity.abs.BEMekInItemStackChemicalToItemStack
 import com.takenokoshi.mekin.blockentity.abs.BEMekInItemStackToItemStackProgressMachine;
 import com.takenokoshi.mekin.blockentity.abs.BEMekInRotaryCondensentrator;
 import com.takenokoshi.mekin.blockentity.gen7.*;
-import com.takenokoshi.mekin.blockentity.x20machine.BEApexChemicalCrystallizer;
-import com.takenokoshi.mekin.blockentity.x20machine.BEEnhancedPrecisionSawmill;
+import com.takenokoshi.mekin.blockentity.tiered.BEApexChemicalCrystallizer;
+import com.takenokoshi.mekin.blockentity.tiered.BEEnhancedPrecisionSawmill;
 import com.takenokoshi.mekin.core.MekInConstants;
 import com.takenokoshi.mekin.core.MekInMathUtils;
 import com.takenokoshi.mekut.blockentity.abs.BEAbstractCompactBoiler;

@@ -2,7 +2,7 @@ package com.takenokoshi.mekin.loottable;
 
 import java.util.List;
 
-import com.takenokoshi.mekin.registries.MekInx20Machines;
+import com.takenokoshi.mekin.registries.MekInTieredMachines;
 import com.takenokoshi.mekin.registries.MekMMRegistryModule;
 import com.takenokoshi.mekin.registries.MekInBlocks;
 import com.takenokoshi.mekin.registries.MekInGen7Machines;
@@ -33,7 +33,7 @@ public class MekInBlockLootProvider extends BaseBlockLootTables {
     protected void generate() {
 
         dropSelfWithContents(MekInMachines.MACHINES.blockRegister.getPrimaryEntries());
-        dropSelfWithContents(MekInx20Machines.MACHINES.blockRegister.getPrimaryEntries());
+        dropSelfWithContents(MekInTieredMachines.MACHINES.blockRegister.getPrimaryEntries());
         dropSelfWithContents(MekInGen7Machines.MACHINES.blockRegister.getPrimaryEntries());
         dropSelfWithContents(MekMMRegistryModule.MACHINES.blockRegister.getPrimaryEntries());
         List.of(new BlockRegistryObject[] {

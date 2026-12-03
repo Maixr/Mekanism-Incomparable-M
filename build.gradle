@@ -149,33 +149,38 @@ configurations {
     datagenImplementation.extendsFrom implementation
 }
 
+// 依赖分成三档，依据是「源码里到底 import 了哪个包」而不是作者的直觉（2026-11-29 实测统计）：
+//   compile+runtime : 代码直接引用 → 必须在 compileClasspath 上
+//   runtimeOnly     : 我们一行都没 import，但被别的 mod 声明为必需依赖 → 只在运行时需要
+//   删除            : 我们不用、别人也不用 → 白拉几百 MB
 dependencies {
-    //Dependencies of Mekanism:Utilities
+    // ---- 代码直接引用（import 统计：mekanism 121 文件 / mekanism.generators 5 /
+    //      com.takenokoshi.mekut 69 / com.takenokoshi.mekaddonlib 47 /
+    //      com.jerry.mekmm 5 / com.jerry.mekextras 2 / fr.iglee42.evolvedmekanism 4 / mezz.jei 7）----
     implementation "curse.maven:mekanism-268560:7904058"
     implementation "curse.maven:mekanism-generators-268566:7904061"
-    implementation "curse.maven:mekanism-additions-345425:7904060"
-    implementation "curse.maven:mekanism-tools-268567:7904062"
-    
-    implementation "curse.maven:mekanism-addon-library-1607060:8744214"
-    implementation "curse.maven:mekanism-water-generator-rebuild-1396471:8492800"
-
+    implementation "curse.maven:mekanism-addon-library-1607060:8744214"   // MekAddonLib: MachineDeferredRegister / MekALRecipeType
+    implementation "curse.maven:mekanism-utilities-1547038:8768467"       // 机器抽象层（BEAbstractCompact* / I*Machine）
+    implementation "curse.maven:mekanism-extras-1026040:7921191"         // com.jerry.mekextras: ExtraUpgrade（Apex 两台）
+    implementation "curse.maven:evolved-mekanism-1230085:7599592"        // EMFactoryTier / BasicAPTRecipe 等
+    implementation "curse.maven:mekanism-more-machine-1275257:7919872"    // MoreMachineUtils mixin + Recycler
+    implementation "curse.maven:jei-238222:7391682"
+    // MekanismElements：src/main 一行都没 import，但 **src/datagen** 里有 10 处 import
+    // （fixdol.mekanismelements 的 MSItems / MSGases）。datagenImplementation 继承 implementation，
+    // 所以必须留在这里，否则 runData 编译不过。
     implementation "curse.maven:mekanism-elements-1103224:8531162"
 
+    // ---- 我们没 import，但 mekanism_utilities 在 mods.toml 里把它们声明成 required，
+    //      dev 端 runClient/runData 缺了会直接被 FML 拒绝加载 ----
+    runtimeOnly "curse.maven:mekanism-additions-345425:7904060"
+    runtimeOnly "curse.maven:mekanism-tools-268567:7904062"
+    // iglee-library：我们不用，但 evolvedmekanism 声明为必需依赖
+    runtimeOnly "curse.maven:iglee-library-541199:7000755"
 
-    implementation "curse.maven:jei-238222:7391682"
-
-    //Mekanism:Utilities itself & Other Mekanism Addons
-    implementation "curse.maven:mekanism-utilities-1547038:8768467"
-    implementation "curse.maven:mekanism-extras-1026040:7921191"
-    implementation "curse.maven:evolved-mekanism-1230085:7599592"
-    implementation "curse.maven:iglee-library-541199:7000755"
-    implementation "curse.maven:evolved-mekanism-extras-1268159:8118026"
-    implementation "curse.maven:mekanism-more-machine-1275257:7919872"
-
-    //AE2 addons
-
-    //other
-    implementation "curse.maven:one-billion-stacks-1631508:8539899"
+    // ---- 已删除（src/main 与 src/datagen 合计 0 处 import，且没有任何已装 mod 声明需要它们）----
+    // mekanism-water-generator-rebuild-1396471  (mwgr，mekut 里是 optional)
+    // evolved-mekanism-extras-1268159           (emextras，包名 io.github.*)
+    // one-billion-stacks-1631508                (整合包里根本没装这个 mod)
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

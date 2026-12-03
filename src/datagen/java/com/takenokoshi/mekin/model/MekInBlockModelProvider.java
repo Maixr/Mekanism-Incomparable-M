@@ -3,7 +3,7 @@ package com.takenokoshi.mekin.model;
 import com.jerry.mekmm.Mekmm;
 import com.takenokoshi.mekaddonlib.registration.MachineRegistryObject;
 import com.takenokoshi.mekin.core.MekInConstants;
-import com.takenokoshi.mekin.registries.MekInx20Machines;
+import com.takenokoshi.mekin.registries.MekInTieredMachines;
 import com.takenokoshi.mekin.registries.MekInBlocks;
 import com.takenokoshi.mekin.registries.MekInGen7Machines;
 import com.takenokoshi.mekin.registries.MekMMRegistryModule;
@@ -112,149 +112,149 @@ public class MekInBlockModelProvider extends BlockStateProvider {
                 MekInConstants.rl("block/machine_front_active/meteor_collector"));
 
         simpleMachine(
-                MekInx20Machines.ENHANCED_CHEMICAL_INFUSER, true,
+                MekInTieredMachines.ENHANCED_CHEMICAL_INFUSER, true,
                 "block/machine/enhanced/chemical_infuser",
                 MekInConstants.rl("block/tier_decoration/enhanced"),
                 MekInConstants.rl("block/machine_front/chemical_infuser"),
                 MekInConstants.rl("block/machine_front_active/chemical_infuser"));
         simpleMachine(
-                MekInx20Machines.ENHANCED_CRUSHER, true,
+                MekInTieredMachines.ENHANCED_CRUSHER, true,
                 "block/machine/enhanced/crusher",
                 MekInConstants.rl("block/tier_decoration/enhanced"),
                 Mekanism.rl("block/crusher/front"),
                 Mekanism.rl("block/crusher/front_active"));
         simpleMachine(
-                MekInx20Machines.ENHANCED_ENERGIZED_SMELTER, true,
+                MekInTieredMachines.ENHANCED_ENERGIZED_SMELTER, true,
                 "block/machine/enhanced/energized_smelter",
                 MekInConstants.rl("block/tier_decoration/enhanced"),
                 Mekanism.rl("block/energized_smelter/front"),
                 Mekanism.rl("block/energized_smelter/front_active"));
         simpleMachine(
-                MekInx20Machines.ENHANCED_ENRICHMENT_CHAMBER, true,
+                MekInTieredMachines.ENHANCED_ENRICHMENT_CHAMBER, true,
                 "block/machine/enhanced/enrichment_chamber",
                 MekInConstants.rl("block/tier_decoration/enhanced"),
                 Mekanism.rl("block/enrichment_chamber/front"),
                 Mekanism.rl("block/enrichment_chamber/front_active"));
         simpleMachine(
-                MekInx20Machines.ENHANCED_PRECISION_SAWMILL, true,
+                MekInTieredMachines.ENHANCED_PRECISION_SAWMILL, true,
                 "block/machine/enhanced/precision_sawmill",
                 MekInConstants.rl("block/tier_decoration/enhanced"),
                 Mekanism.rl("block/precision_sawmill/front"),
                 Mekanism.rl("block/precision_sawmill/front_active"));
         simpleMachine(
-                MekInx20Machines.ENHANCED_ROTARY_CONDENSENTRATOR, true,
+                MekInTieredMachines.ENHANCED_ROTARY_CONDENSENTRATOR, true,
                 "block/machine/enhanced/rotary_condensentrator",
                 MekInConstants.rl("block/tier_decoration/enhanced"),
                 MekInConstants.rl("block/machine_front/rotary_condensentrator"),
                 MekInConstants.rl("block/machine_front_active/rotary_condensentrator"));
 
         simpleMachine(
-                MekInx20Machines.POTENT_BOILER, false,
+                MekInTieredMachines.POTENT_BOILER, false,
                 "block/machine/potent/boiler",
                 MekInConstants.rl("block/tier_decoration/potent"),
                 MekUtConstants.rl("block/machine_front/boiler"),
                 MekUtConstants.rl("block/machine_front_active/boiler"));
         simpleMachine(
-                MekInx20Machines.POTENT_ELECTROLYTIC_SEPARATOR, true,
+                MekInTieredMachines.POTENT_ELECTROLYTIC_SEPARATOR, true,
                 "block/machine/potent/electrolytic_separator",
                 MekInConstants.rl("block/tier_decoration/potent"),
                 MekInConstants.rl("block/machine_front/electrolytic_separator"),
                 MekInConstants.rl("block/machine_front_active/electrolytic_separator"));
         simpleMachine(
-                MekInx20Machines.POTENT_ICE_MAKER, true,
+                MekInTieredMachines.POTENT_ICE_MAKER, true,
                 "block/machine/potent/ice_maker",
                 MekInConstants.rl("block/tier_decoration/potent"),
                 MekUtConstants.rl("block/machine_front/ice_maker"),
                 MekUtConstants.rl("block/machine_front_active/ice_maker"));
         simpleMachine(
-                MekInx20Machines.POTENT_INDUSTRIAL_TURBINE, true,
+                MekInTieredMachines.POTENT_INDUSTRIAL_TURBINE, true,
                 "block/machine/potent/industrial_turbine",
                 MekInConstants.rl("block/tier_decoration/potent"),
                 MekUtConstants.rl("block/machine_front/industrial_turbine"),
                 MekUtConstants.rl("block/machine_front_active/industrial_turbine"));
         simpleMachine(
-                MekInx20Machines.POTENT_OSMIUM_COMPRESSOR, true,
+                MekInTieredMachines.POTENT_OSMIUM_COMPRESSOR, true,
                 "block/machine/potent/osmium_compressor",
                 MekInConstants.rl("block/tier_decoration/potent"),
                 Mekanism.rl("block/osmium_compressor/front"),
                 Mekanism.rl("block/osmium_compressor/front_active"));
         simpleMachine(
-                MekInx20Machines.POTENT_PAINTING_MACHINE, true,
+                MekInTieredMachines.POTENT_PAINTING_MACHINE, true,
                 "block/machine/potent/painting_machine",
                 MekInConstants.rl("block/tier_decoration/potent"),
                 Mekanism.rl("block/painting_machine/front"),
                 Mekanism.rl("block/painting_machine/front_active"));
         simpleMachine(
-                MekInx20Machines.POTENT_PURIFICATION_CHAMBER, true,
+                MekInTieredMachines.POTENT_PURIFICATION_CHAMBER, true,
                 "block/machine/potent/purification_chamber",
                 MekInConstants.rl("block/tier_decoration/potent"),
                 Mekanism.rl("block/purification_chamber/front"),
                 Mekanism.rl("block/purification_chamber/front_active"));
 
         simpleMachine(
-                MekInx20Machines.POTENT_SMALL_DIGITAL_ASSEMBLER, true,
+                MekInTieredMachines.POTENT_SMALL_DIGITAL_ASSEMBLER, true,
                 "block/machine/potent/small_digital_assembler",
                 MekInConstants.rl("block/tier_decoration/potent"),
                 MekUtConstants.rl("block/machine_front/small_digital_assembler"),
                 MekUtConstants.rl("block/machine_front_active/small_digital_assembler"));
         simpleMachine(
-                MekInx20Machines.POTENT_THERMAL_EVAPORATION_PLANT, false,
+                MekInTieredMachines.POTENT_THERMAL_EVAPORATION_PLANT, false,
                 "block/machine/potent/tep",
                 MekInConstants.rl("block/tier_decoration/potent"),
                 MekUtConstants.rl("block/machine_front/tep"),
                 MekUtConstants.rl("block/machine_front_active/tep"));
 
         simpleMachine(
-                MekInx20Machines.PRIME_CHEMICAL_CUTTER, true,
+                MekInTieredMachines.PRIME_CHEMICAL_CUTTER, true,
                 "block/machine/prime/chemical_cutter",
                 MekInConstants.rl("block/tier_decoration/prime"),
                 MekUtConstants.rl("block/machine_front/chemical_cutter"),
                 MekUtConstants.rl("block/machine_front_active/chemical_cutter"));
         simpleMachine(
-                MekInx20Machines.PRIME_CHEMICAL_INJECTION_CHAMBER, true,
+                MekInTieredMachines.PRIME_CHEMICAL_INJECTION_CHAMBER, true,
                 "block/machine/prime/chemical_injection_chamber",
                 MekInConstants.rl("block/tier_decoration/prime"),
                 Mekanism.rl("block/chemical_injection_chamber/front"),
                 Mekanism.rl("block/chemical_injection_chamber/front_active"));
         simpleMachine(
-                MekInx20Machines.PRIME_FISSION_REACTOR, false,
+                MekInTieredMachines.PRIME_FISSION_REACTOR, false,
                 "block/machine/prime/fission_reactor",
                 MekInConstants.rl("block/tier_decoration/prime"),
                 MekUtConstants.rl("block/machine_front/fission_reactor"),
                 MekUtConstants.rl("block/machine_front_active/fission_reactor"));
         simpleMachine(
-                MekInx20Machines.PRIME_SMALL_DIGITAL_REACTION_CHAMBER, true,
+                MekInTieredMachines.PRIME_SMALL_DIGITAL_REACTION_CHAMBER, true,
                 "block/machine/prime/small_digital_reaction_chamber",
                 MekInConstants.rl("block/tier_decoration/prime"),
                 MekUtConstants.rl("block/machine_front/small_digital_reaction_chamber"),
                 MekUtConstants.rl("block/machine_front_active/small_digital_reaction_chamber"));
 
         simpleMachine(
-                MekInx20Machines.APEX_CHEMICAL_CRYSTALLIZER, true,
+                MekInTieredMachines.APEX_CHEMICAL_CRYSTALLIZER, true,
                 "block/machine/apex/chemical_crystallizer",
                 MekInConstants.rl("block/tier_decoration/apex"),
                 MekInConstants.rl("block/machine_front/chemical_crystallizer"),
                 MekInConstants.rl("block/machine_front_active/chemical_crystallizer"));
         simpleMachine(
-                MekInx20Machines.APEX_CHEMICAL_DISSOLUTION_CHAMBER, true,
+                MekInTieredMachines.APEX_CHEMICAL_DISSOLUTION_CHAMBER, true,
                 "block/machine/apex/chemical_dissolution_chamber",
                 MekInConstants.rl("block/tier_decoration/apex"),
                 MekInConstants.rl("block/machine_front/chemical_dissolution_chamber"),
                 MekInConstants.rl("block/machine_front_active/chemical_dissolution_chamber"));
         simpleMachine(
-                MekInx20Machines.APEX_CHEMICAL_WASHER, true,
+                MekInTieredMachines.APEX_CHEMICAL_WASHER, true,
                 "block/machine/apex/chemical_washer",
                 MekInConstants.rl("block/tier_decoration/apex"),
                 MekInConstants.rl("block/machine_front/chemical_washer"),
                 MekInConstants.rl("block/machine_front_active/chemical_washer"));
         simpleMachine(
-                MekInx20Machines.APEX_LAZER_COMPRESS_NUCLEO_SYNTHESIZER, true,
+                MekInTieredMachines.APEX_LAZER_COMPRESS_NUCLEO_SYNTHESIZER, true,
                 "block/machine/apex/lazer_compress_nucleo_synthesizer",
                 MekInConstants.rl("block/tier_decoration/apex"),
                 MekUtConstants.rl("block/machine_front/lazer_compress_nucleo_synthesizer"),
                 MekUtConstants.rl("block/machine_front_active/lazer_compress_nucleo_synthesizer"));
         simpleMachine(
-                MekInx20Machines.APEX_SUPERCRITICAL_PHASE_SHIFTER, true,
+                MekInTieredMachines.APEX_SUPERCRITICAL_PHASE_SHIFTER, true,
                 "block/machine/apex/sps",
                 MekInConstants.rl("block/tier_decoration/apex"),
                 MekUtConstants.rl("block/machine_front/sps"),
