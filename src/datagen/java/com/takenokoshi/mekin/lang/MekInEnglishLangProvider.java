@@ -81,6 +81,7 @@ public class MekInEnglishLangProvider extends LanguageProvider {
                 MekInChemicals.POTASSIUM_CHLORATE,
                 MekInChemicals.TITANIUM,
                 MekInChemicals.SILVER,
+                MekInChemicals.SCARLET_SILVER,
         }).forEach(this::addChemical);
 
         addLang(MekInMachines.CHEMICAL_EXTRACTOR.descriptionEntry,

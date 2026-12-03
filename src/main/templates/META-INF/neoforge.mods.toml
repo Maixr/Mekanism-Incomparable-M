@@ -133,7 +133,7 @@ config="${mod_id}.mixins.json"
 [[dependencies.${mod_id}]]
     modId="mekanism_extras"
     type="required"
-    versionRange="[1.4.2,)"
+    versionRange="[1.4.0,)"
     ordering="NONE"
     side="BOTH"
 
@@ -142,7 +142,7 @@ config="${mod_id}.mixins.json"
 [[dependencies.${mod_id}]]
     modId="mekmm"
     type="optional"
-    versionRange="[1.4,)"
+    versionRange="[1.3,)"
     ordering="AFTER"
     side="BOTH"
 
@@ -150,7 +150,7 @@ config="${mod_id}.mixins.json"
 [[dependencies.${mod_id}]]
     modId="evolvedmekanism"
     type="optional"
-    versionRange="[1.3,)"
+    versionRange="[1.2,)"
     ordering="AFTER"
     side="BOTH"
 

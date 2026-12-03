@@ -30,7 +30,9 @@ sourceSets.main.resources {
 
     // Exclude common development only resources from finalized outputs
     exclude("**/*.bbmodel") // BlockBench project files
-    exclude("src/generated/**/.cache") // datagen cache files
+    // 旧写法 "src/generated/**/.cache" 不匹配打包时的相对路径（.cache/xxx），
+    // 会把 datagen 缓存打进 jar（发布版 1.1.2 的 jar 里就有这 7 个文件）。
+    exclude("**/.cache/**") // datagen cache files
 }
 
 repositories {
