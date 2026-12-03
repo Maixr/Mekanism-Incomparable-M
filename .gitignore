@@ -36,6 +36,9 @@ bin/
 _maven/
 _ref/
 build_out.txt
+datagen_out.txt
+/logs/
+/run/
 *.log
 
 ### Minecraft Modding ###
