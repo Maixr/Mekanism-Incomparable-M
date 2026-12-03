@@ -188,8 +188,8 @@ public class MekInItems {
             "trajectory_alloy", 0x6FAFE6, false);
     public static final ItemRegistryObject<MekUtBasicItem> RESONANCE_ALLOY = registerBasic(
             "resonance_alloy", 0x8BE0C0, false);
-    public static final ItemRegistryObject<MekUtBasicItem> COODINATE_ALLOY = registerBasic(
-            "coodinate_alloy", 0xA0E0FF, false);
+    public static final ItemRegistryObject<MekUtBasicItem> COORDINATE_ALLOY = registerBasic(
+            "coordinate_alloy", 0xA0E0FF, false);
 
     // 控制电路（analysis / memory / relativity / timespace 四走占位贴图）
     public static final ItemRegistryObject<MekUtBasicItem> ANALYSIS_CONTROL_CIRCUIT = registerBasic(
@@ -228,6 +228,36 @@ public class MekInItems {
             .register("printed_clock_processor");
     public static final ItemRegistryObject<Item> SEMICONDUCTIVE_ALLOY_CIRCUIT_BOARD = ITEMS
             .register("semiconductive_alloy_circuit_board");
+
+
+    // ================================================================
+    // 第二批孤儿贴图恢复（2026-12-03）：electrine / metastable / dimentional / overload
+    // 同样属于「贴图还在、注册被删」。
+    // ================================================================
+    // electrine（电素）——无社区译名先例，中文暂定"电素"
+    public static final ItemRegistryObject<MekUtBasicItem> ELECTRINE_INGOT = registerBasic(
+            "electrine_ingot", 0x7FD4C1, false);
+    public static final ItemRegistryObject<Item> ELECTRINE_DUST = ITEMS
+            .register("electrine_dust");
+    public static final ItemRegistryObject<MekUtBasicItem> ENRICHED_ELECTRINE = registerBasic(
+            "enriched_electrine", 0xB4F0E6, true);
+    // metastable（亚稳态金属，名字由作者指定）
+    public static final ItemRegistryObject<MekUtBasicItem> METASTABLE_ALLOY_INGOT = registerBasic(
+            "metastable_alloy_ingot", 0x9AA7B8, false);
+    // dimentional -> 已纠正为 dimensional
+    public static final ItemRegistryObject<Item> DIMENSIONAL_PROCESSOR = ITEMS
+            .register("dimensional_processor");
+    public static final ItemRegistryObject<Item> PRINTED_DIMENSIONAL_PROCESSOR = ITEMS
+            .register("printed_dimensional_processor");
+    // overload（过载，译名沿用 mekanism_utilities 官方 zh_cn）
+    public static final ItemRegistryObject<Item> RAW_OVERLOAD = ITEMS
+            .register("raw_overload");
+    public static final ItemRegistryObject<Item> OVERLOAD_CLUMP = ITEMS
+            .register("overload_clump");
+    public static final ItemRegistryObject<Item> OVERLOAD_CRYSTAL = ITEMS
+            .register("overload_crystal");
+    public static final ItemRegistryObject<Item> OVERLOAD_SHARD = ITEMS
+            .register("overload_shard");
 
     private static ItemRegistryObject<Item> registerFoiling(String name) {
         return ITEMS.registerItem(name, props -> new Item(props) {
