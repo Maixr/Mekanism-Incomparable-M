@@ -259,6 +259,20 @@ public class MekInItems {
     public static final ItemRegistryObject<Item> OVERLOAD_SHARD = ITEMS
             .register("overload_shard");
 
+
+    // ================================================================
+    // 第三批：最后 5 组孤儿贴图（2026-12-03，按作者要求全注册）
+    // flagment 是原文拼写错误，已纠正为 fragment
+    // ================================================================
+    public static final ItemRegistryObject<Item> NEUTRON_STAR_FRAGMENT = ITEMS
+            .register("neutron_star_fragment");
+    // 星光的 3 个缺项：用与现有 17 种星光一致的附魔光效
+    public static final ItemRegistryObject<Item> CERTUS_QUARTZ_STARLIGHT = registerFoiling("certus_quartz_starlight");
+    public static final ItemRegistryObject<Item> ENTRO_STARLIGHT = registerFoiling("entro_starlight");
+    public static final ItemRegistryObject<Item> OVERLOAD_STARLIGHT = registerFoiling("overload_starlight");
+    public static final ItemRegistryObject<Item> NEXUS_STORAGE_COMPONENT = ITEMS
+            .register("nexus_storage_component");
+
     private static ItemRegistryObject<Item> registerFoiling(String name) {
         return ITEMS.registerItem(name, props -> new Item(props) {
             public boolean isFoil(ItemStack stack) {
