@@ -38,4 +38,7 @@ public class MekInChemicals {
     public static final DeferredChemical<?> REDSTONE_PLASMA = CHEMICALS.register("redstone_plasma", 0xFFB30505);
     public static final DeferredChemical<?> TIN_PLASMA = CHEMICALS.register("tin_plasma", 0xFFCCCCD9);
     public static final DeferredChemical<?> URANIUM_PLASMA = CHEMICALS.register("uranium_plasma", 0xFF9BE199);
+
+    // ja_jp 里已有「超導緋銀」，但化学物质没注册（2026-12-03 恢复）
+    public static final DeferredChemical<?> SCARLET_SILVER = CHEMICALS.register("scarlet_silver", 0xFF8E2C3A);
 }

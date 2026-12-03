@@ -162,6 +162,73 @@ public class MekInItems {
     public static final ItemRegistryObject<Item> ETERNAL_STARLIGHT = ITEMS
             .register("eternal_starlight", EnumColor.INDIGO);
 
+
+    // ================================================================
+    // 以下 27 项曾存在于 ja_jp 与贴图目录里，但注册代码被删掉了（2026-12-03 恢复注册）。
+    // 贴图路径沿用仓库里已有的 textures/item/**；没有贴图的 8 项见 _placeholder 注释。
+    // ================================================================
+    // 锭 / 粉 / 浓缩
+    public static final ItemRegistryObject<MekUtBasicItem> SCARLET_SILVER_INGOT = registerBasic(
+            "scarlet_silver_ingot", 0x8E2C3A, false);
+    public static final ItemRegistryObject<MekUtBasicItem> ASTRAL_GLOWSTONE_INGOT = registerBasic(
+            "astral_glowstone_ingot", 0xFFD98A, false);
+    public static final ItemRegistryObject<MekUtBasicItem> NEUTRONIUM_INGOT = registerBasic(
+            "neutronium_ingot", 0xD9D9D9, false);
+    public static final ItemRegistryObject<MekUtBasicItem> SEMICONDUCTIVE_ALLOY_INGOT = registerBasic(
+            "semiconductive_alloy_ingot", 0x7A8CA0, false);
+    public static final ItemRegistryObject<Item> SCARLET_SILVER_DUST = ITEMS
+            .register("scarlet_silver_dust");
+    public static final ItemRegistryObject<MekUtBasicItem> ENRICHED_SCARLET_SILVER = registerBasic(
+            "enriched_scarlet_silver", 0xB33A4A, true);
+
+    // 合金（exorefractive / trajectory / resonance / coodinate 四张贴图是占位，见 textures/item/alloy）
+    public static final ItemRegistryObject<MekUtBasicItem> EXOREFRACTIVE_PRISMATIC_ALLOY = registerBasic(
+            "exorefractive_prismatic_alloy", 0xC9A0FF, true);
+    public static final ItemRegistryObject<MekUtBasicItem> TRAJECTORY_ALLOY = registerBasic(
+            "trajectory_alloy", 0x6FAFE6, false);
+    public static final ItemRegistryObject<MekUtBasicItem> RESONANCE_ALLOY = registerBasic(
+            "resonance_alloy", 0x8BE0C0, false);
+    public static final ItemRegistryObject<MekUtBasicItem> COODINATE_ALLOY = registerBasic(
+            "coodinate_alloy", 0xA0E0FF, false);
+
+    // 控制电路（analysis / memory / relativity / timespace 四走占位贴图）
+    public static final ItemRegistryObject<MekUtBasicItem> ANALYSIS_CONTROL_CIRCUIT = registerBasic(
+            "analysis_control_circuit", 0x5BC8E8, false);
+    public static final ItemRegistryObject<MekUtBasicItem> MEMORY_CONTROL_CIRCUIT = registerBasic(
+            "memory_control_circuit", 0x8E6BE8, false);
+    public static final ItemRegistryObject<MekUtBasicItem> RELATIVITY_CONTROL_CIRCUIT = registerBasic(
+            "relativity_control_circuit", 0xE8A34A, false);
+    public static final ItemRegistryObject<MekUtBasicItem> TIMESPACE_CONTROL_CIRCUIT = registerBasic(
+            "timespace_control_circuit", 0xE85BC8, false);
+
+    // 处理器（贴图 + 印刷版贴图此前都已存在，但一个都没注册）
+    public static final ItemRegistryObject<Item> PHOTON_PROCESSOR = ITEMS
+            .register("photon_processor");
+    public static final ItemRegistryObject<Item> GRAVITON_PROCESSOR = ITEMS
+            .register("graviton_processor");
+    public static final ItemRegistryObject<Item> OBSERVATION_PROCESSOR = ITEMS
+            .register("observation_processor");
+    public static final ItemRegistryObject<Item> TRANSMISSION_PROCESSOR = ITEMS
+            .register("transmission_processor");
+    public static final ItemRegistryObject<Item> RANDOM_PROCESSOR = ITEMS
+            .register("random_processor");
+    public static final ItemRegistryObject<Item> CLOCK_PROCESSOR = ITEMS
+            .register("clock_processor");
+    public static final ItemRegistryObject<Item> PRINTED_PHOTON_PROCESSOR = ITEMS
+            .register("printed_photon_processor");
+    public static final ItemRegistryObject<Item> PRINTED_GRAVITON_PROCESSOR = ITEMS
+            .register("printed_graviton_processor");
+    public static final ItemRegistryObject<Item> PRINTED_OBSERVATION_PROCESSOR = ITEMS
+            .register("printed_observation_processor");
+    public static final ItemRegistryObject<Item> PRINTED_TRANSMISSION_PROCESSOR = ITEMS
+            .register("printed_transmission_processor");
+    public static final ItemRegistryObject<Item> PRINTED_RANDOM_PROCESSOR = ITEMS
+            .register("printed_random_processor");
+    public static final ItemRegistryObject<Item> PRINTED_CLOCK_PROCESSOR = ITEMS
+            .register("printed_clock_processor");
+    public static final ItemRegistryObject<Item> SEMICONDUCTIVE_ALLOY_CIRCUIT_BOARD = ITEMS
+            .register("semiconductive_alloy_circuit_board");
+
     private static ItemRegistryObject<Item> registerFoiling(String name) {
         return ITEMS.registerItem(name, props -> new Item(props) {
             public boolean isFoil(ItemStack stack) {
