@@ -163,6 +163,66 @@ public class MekInItems {
             .register("eternal_starlight", EnumColor.INDIGO);
 
 
+
+    // ================================================================
+    // 只注册 mekin 自有、且仓库里已有**作者真实贴图**的内容（2026-12-10 重做）
+    // 不在此重复注册：
+    //   · 前置模组 mekut 的 raw_overload / overload_clump / overload_crystal / overload_shard
+    //   · 兄弟模组 astral_mekanism 的 astral_glowstone_ingot / photon_processor /
+    //     printed_photon_processor / coodinate_alloy / timespace_control_circuit
+    //   · 无任何真实贴图的：8 个控制矩阵、exorefractive/trajectory/resonance 合金、
+    //     analysis/memory/relativity 电路
+    // ================================================================
+    public static final ItemRegistryObject<Item> SCARLET_SILVER_INGOT = ITEMS
+            .register("scarlet_silver_ingot");
+    public static final ItemRegistryObject<Item> NEUTRONIUM_INGOT = ITEMS
+            .register("neutronium_ingot");
+    public static final ItemRegistryObject<Item> SEMICONDUCTIVE_ALLOY_INGOT = ITEMS
+            .register("semiconductive_alloy_ingot");
+    public static final ItemRegistryObject<Item> SCARLET_SILVER_DUST = ITEMS
+            .register("scarlet_silver_dust");
+    public static final ItemRegistryObject<Item> GRAVITON_PROCESSOR = ITEMS
+            .register("graviton_processor");
+    public static final ItemRegistryObject<Item> OBSERVATION_PROCESSOR = ITEMS
+            .register("observation_processor");
+    public static final ItemRegistryObject<Item> TRANSMISSION_PROCESSOR = ITEMS
+            .register("transmission_processor");
+    public static final ItemRegistryObject<Item> RANDOM_PROCESSOR = ITEMS
+            .register("random_processor");
+    public static final ItemRegistryObject<Item> CLOCK_PROCESSOR = ITEMS
+            .register("clock_processor");
+    public static final ItemRegistryObject<Item> PRINTED_GRAVITON_PROCESSOR = ITEMS
+            .register("printed_graviton_processor");
+    public static final ItemRegistryObject<Item> PRINTED_OBSERVATION_PROCESSOR = ITEMS
+            .register("printed_observation_processor");
+    public static final ItemRegistryObject<Item> PRINTED_TRANSMISSION_PROCESSOR = ITEMS
+            .register("printed_transmission_processor");
+    public static final ItemRegistryObject<Item> PRINTED_RANDOM_PROCESSOR = ITEMS
+            .register("printed_random_processor");
+    public static final ItemRegistryObject<Item> PRINTED_CLOCK_PROCESSOR = ITEMS
+            .register("printed_clock_processor");
+    public static final ItemRegistryObject<Item> SEMICONDUCTIVE_ALLOY_CIRCUIT_BOARD = ITEMS
+            .register("semiconductive_alloy_circuit_board");
+    public static final ItemRegistryObject<Item> ELECTRINE_INGOT = ITEMS
+            .register("electrine_ingot");
+    public static final ItemRegistryObject<Item> ELECTRINE_DUST = ITEMS
+            .register("electrine_dust");
+    public static final ItemRegistryObject<Item> METASTABLE_ALLOY_INGOT = ITEMS
+            .register("metastable_alloy_ingot");
+    public static final ItemRegistryObject<Item> DIMENSIONAL_PROCESSOR = ITEMS
+            .register("dimensional_processor");
+    public static final ItemRegistryObject<Item> PRINTED_DIMENSIONAL_PROCESSOR = ITEMS
+            .register("printed_dimensional_processor");
+    public static final ItemRegistryObject<Item> NEUTRON_STAR_FRAGMENT = ITEMS
+            .register("neutron_star_fragment");
+    public static final ItemRegistryObject<Item> NEXUS_STORAGE_COMPONENT = ITEMS
+            .register("nexus_storage_component");
+    public static final ItemRegistryObject<Item> ENRICHED_SCARLET_SILVER = registerFoiling("enriched_scarlet_silver");
+    public static final ItemRegistryObject<Item> ENRICHED_ELECTRINE = registerFoiling("enriched_electrine");
+    public static final ItemRegistryObject<Item> CERTUS_QUARTZ_STARLIGHT = registerFoiling("certus_quartz_starlight");
+    public static final ItemRegistryObject<Item> ENTRO_STARLIGHT = registerFoiling("entro_starlight");
+    public static final ItemRegistryObject<Item> OVERLOAD_STARLIGHT = registerFoiling("overload_starlight");
+
     private static ItemRegistryObject<Item> registerFoiling(String name) {
         return ITEMS.registerItem(name, props -> new Item(props) {
             public boolean isFoil(ItemStack stack) {

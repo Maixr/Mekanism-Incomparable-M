@@ -39,4 +39,7 @@ public class MekInChemicals {
     public static final DeferredChemical<?> TIN_PLASMA = CHEMICALS.register("tin_plasma", 0xFFCCCCD9);
     public static final DeferredChemical<?> URANIUM_PLASMA = CHEMICALS.register("uranium_plasma", 0xFF9BE199);
 
+
+    // mekin 自有化学物质（mekut / astral_mekanism 均未注册）
+    public static final DeferredChemical<?> SCARLET_SILVER = CHEMICALS.register("scarlet_silver", 0xFF8E2C3A);
 }
