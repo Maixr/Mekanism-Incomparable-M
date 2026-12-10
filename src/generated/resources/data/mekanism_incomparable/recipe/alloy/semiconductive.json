@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:metallurgic_infusing",
+  "chemical_input": {
+    "amount": 80,
+    "chemical": "mekanism_incomparable:silicon_plasma"
+  },
+  "item_input": {
+    "count": 2,
+    "item": "mekanism_incomparable:electrine_ingot"
+  },
+  "output": {
+    "count": 1,
+    "id": "mekanism_incomparable:semiconductive_alloy_ingot"
+  },
+  "per_tick_usage": false
+}

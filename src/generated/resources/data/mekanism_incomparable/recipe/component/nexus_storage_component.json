@@ -1,0 +1,25 @@
+{
+  "type": "mekanism_utilities:small_digital_assembler",
+  "chemical_input": {
+    "amount": 640,
+    "chemical": "mekanism:gold"
+  },
+  "fluid_input": {
+    "amount": 200,
+    "tag": "c:water"
+  },
+  "list_item_input": [
+    {
+      "count": 1,
+      "item": "mekanism_incomparable:semiconductive_alloy_circuit_board"
+    },
+    {
+      "count": 1,
+      "item": "mekanism:advanced_control_circuit"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "mekanism_incomparable:nexus_storage_component"
+  }
+}

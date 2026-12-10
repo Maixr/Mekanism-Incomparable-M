@@ -1,0 +1,21 @@
+{
+  "type": "mekanism_utilities:small_digital_assembler",
+  "chemical_input": {
+    "amount": 160,
+    "chemical": "mekanism_incomparable:silicon_plasma"
+  },
+  "fluid_input": {
+    "amount": 100,
+    "tag": "c:water"
+  },
+  "list_item_input": [
+    {
+      "count": 4,
+      "item": "mekanismelements:pellet_neutron_source"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "mekanism_incomparable:neutron_star_fragment"
+  }
+}
