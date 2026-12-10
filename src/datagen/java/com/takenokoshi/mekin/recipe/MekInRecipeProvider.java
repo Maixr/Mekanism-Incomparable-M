@@ -17,6 +17,7 @@ public class MekInRecipeProvider extends RecipeProvider {
 
     @Override
     protected void buildRecipes(RecipeOutput output) {
+        AddedItemRecipes.buildRecipes(output, RecipeProvider::has);
         AETRecipes.buildRecipes(output);
         APTRecipes.buildRecipes(output);
         ChemicalConvertionRecipes.buildRecipes(output);
